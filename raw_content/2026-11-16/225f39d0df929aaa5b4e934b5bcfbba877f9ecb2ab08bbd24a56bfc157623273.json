@@ -1,0 +1,20 @@
+{
+  "title": "In-Context Estimation and Prediction for Parametric ODEs",
+  "link": "https://arxiv.org/abs/2611.21268v1",
+  "published": "2026-11-16T15:38:21Z",
+  "updated": "2026-11-16T15:38:21Z",
+  "summary": "Transformers have demonstrated the ability to perform in-context learning, that is, to adapt to new tasks from a few examples without updating their parameters. Existing theory has largely focused on emulating gradient-based algorithms for convex statistical problems or establishing general function approximation guarantees without exploiting the underlying statistical structure. We study in-context parameter estimation and trajectory prediction for parametric ordinary differential equations (ODEs), where estimation is generally nonconvex. Under suitable identifiability and regularity conditions, we construct a transformer that estimates unknown system parameters from noisy trajectory observations through a two-stage approximate maximum likelihood procedure: a coarse search provides an initialization within a locally strongly convex region, followed by gradient descent with local linear contraction. For prediction, we compose this estimator with a neural approximation of the ODE solution map. We further show that, through parameter sharing, a single transformer can perform both parameter estimation and trajectory prediction simultaneously. For these constructions, we establish nonasymptotic guarantees and finite-pretraining oracle inequalities that separate errors due to finite pretraining data, finite context length, and finite-sized transformer approximation. Numerical experiments on linear and nonlinear ODEs further show that pretrained transformers can benefit from longer inference contexts without updating their weights.",
+  "id": "http://arxiv.org/abs/2611.21268v1",
+  "authors": [
+    "Abdullah Ahmed",
+    "Yun Yang"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "math.NA",
+    "math.ST",
+    "stat.ML"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.21268v1"
+}
