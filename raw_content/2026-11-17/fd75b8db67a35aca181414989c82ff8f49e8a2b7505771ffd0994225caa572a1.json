@@ -1,0 +1,19 @@
+{
+  "title": "FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond",
+  "link": "https://arxiv.org/abs/2611.23055v1",
+  "published": "2026-11-17T16:49:21Z",
+  "updated": "2026-11-17T16:49:21Z",
+  "summary": "Long-video question answering benchmarks like Video-MME-v2 typically evaluate systems under a uniform frame budget for every question, despite stark variation in the evidence each query actually demands. We analyze this mismatch on Video-MME-v2 and find that different question subsets prefer different frozen frame-budget policies, while uniformly increasing the frame count does not reliably improve all metrics. These findings motivate fixed-mean frame-budget routing, a controlled inference setting in which each question may receive a different frame budget while the average budget matches a uniform reference. We introduce FrameRouter, a training-free test-time framework that combines an evidence-demand router, a budget-constrained allocation rule, and a frozen bank of frame-sampling policies. By controlling how much visual evidence each question receives while leaving the underlying samplers unchanged, FrameRouter is orthogonal to query-aware frame selection. Across Video-MME-v2 and several long-video understanding benchmarks, FrameRouter improves long-video question answering by using the same average visual budget more selectively across questions. Code is available at https://github.com/bingjunluo/FrameRouter.",
+  "id": "http://arxiv.org/abs/2611.23055v1",
+  "authors": [
+    "Bingjun Luo",
+    "Jialin Guo",
+    "Siqi Li"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.CV",
+    "cs.LG"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.23055v1"
+}
