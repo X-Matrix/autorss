@@ -1,0 +1,16 @@
+{
+  "title": "Don't Forecast the Noise: Latent-Space Pretraining for Time-Series Foundation Models",
+  "link": "https://arxiv.org/abs/2611.41588v1",
+  "published": "2026-11-30T16:39:58Z",
+  "updated": "2026-11-30T16:39:58Z",
+  "summary": "Current time-series foundation models forecast in value space, following the language-modelling recipe of next-token prediction. Because the observed series is one realisation of a stochastic process, a value-space loss trains the model against targets that carry intrinsic noise that no model can predict. We propose Latent Forecasting, a training framework in which a patch embedding, an encoder and a causal forecaster are trained jointly to predict the next patch in latent space. The forecasts align with the latents of an EMA teacher, a contrastive loss separates the latents of different patches and series, and the SIGReg regulariser prevents the collapse of the latents. The framework is decoupled from the choice of encoder and forecaster architecture. A small head, trained on the frozen model, maps the latent forecasts back to values. We train and evaluate on GIFT-Eval. We demonstrate the feasibility of training a forecasting model in latent space only. The downstream forecast in value space matches the performance of a value-space model trained with the rest of our recipe. After training on about 20% of the GIFT-Eval pretraining corpus, our model scores a GM-MASE of 0.93. A Moirai-style value-space model of a similar size scores 0.94.",
+  "id": "http://arxiv.org/abs/2611.41588v1",
+  "authors": [
+    "Jeremy Sylvain Cochoy"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.41588v1"
+}

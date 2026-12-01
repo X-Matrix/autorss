@@ -1,0 +1,19 @@
+{
+  "title": "Taking Autoencoder Communications to Link Layer: AI-Native Incremental Redundancy for Low Latency",
+  "link": "https://arxiv.org/abs/2611.41701v1",
+  "published": "2026-11-30T17:34:16Z",
+  "updated": "2026-11-30T17:34:16Z",
+  "summary": "The AI-native framework of autoencoder (AE) communications learns an end-to-end PHY-layer mapping from information bits to complex modulated symbols and their recovery from received samples, jointly integrating modulation and coding and potentially outperforming conventional schemes in short-block transmission or under training-test channel mismatch. However, an AE with a fixed blocklength cannot satisfy link-layer latency and reliability requirements when decoding fails. This paper extends AE-based communications to the link layer through a cross-layer design that maintains consistent transmit power normalization under variable-length transmissions, equips the decoder with a feedback signal for ACK/NACK decisions, and orchestrates feedback-driven retransmissions to maximize goodput. We introduce an incremental redundancy method driven by a learned prefix decoder and compare it with a single-shot fixed-latency baseline and a Chase-style repetition baseline. The proposed method introduces stage-wise transmitter branches that explicitly generate redundancy increments while keeping the receiver and feedback unchanged, enabling round-specific redundancy without modifying the receiver. Using a universal training curriculum and a multi-round objective that balances early- and final-round decoding performance, we evaluate goodput across channel and antenna configurations. Results show that the proposed stage-wise incremental method outperforms repetition and single-shot baselines, with gains most pronounced under fading and increasing with the number of antennas.",
+  "id": "http://arxiv.org/abs/2611.41701v1",
+  "authors": [
+    "Yalin E. Sagduyu",
+    "Tugba Erpek"
+  ],
+  "categories": [
+    "cs.NI",
+    "cs.AI",
+    "cs.LG",
+    "eess.SP"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.41701v1"
+}

@@ -1,0 +1,25 @@
+{
+  "title": "HoloMotion-2 Technical Report",
+  "link": "https://arxiv.org/abs/2611.41643v1",
+  "published": "2026-11-30T17:05:10Z",
+  "updated": "2026-11-30T17:05:10Z",
+  "summary": "Achieving general purpose humanoid control requires moving beyond rigid, single format tracking interfaces to serve diverse upstream systems, from teleoperators and motion planners to high level embodied agents. This calls for a universal wholebody controller capable of executing any command spanning spatially and temporally sparse pose targets, task level goals, and ultimately multimodal instructions such as natural language. However, mapping such under-specified commands to physically viable whole body motion is severely under constrained and multimodal. Toward this vision, we present HoloMotion2, a generative behavior foundation model trained in two stages. First, we train a sparse prior and latent routed Mixture of Experts (MoE) state action flow policy via behavior cloning and DAgger, distilling dense demonstrations to handle spatial and temporally sparse commands. Second, we perform physical post training via closed loop RL with a differentiable world model, eliminating sample likelihood estimation by back propagating multistep reward gradients directly through the learned dynamics and the flow solver. As a result, a single controller seamlessly executes both dense motion sequences and sparse task commands. Across major general motion tracking benchmarks, including HumanTracker and MotionChallenge, world model optimization improves tracking success by over 50% over supervised imitation and achieves state of the art performance over published baselines. Real-world deployments on Unitree G1 across diverse downstream tasks further demonstrate its physical robustness and generalization. Our code and model will be released soon.",
+  "id": "http://arxiv.org/abs/2611.41643v1",
+  "authors": [
+    "Liu Liu",
+    "Xihan Ma",
+    "Lulu Cao",
+    "Xuyuan Miao",
+    "Bo Zhang",
+    "Zhengchen Wu",
+    "Min Du",
+    "Kaihui Wang",
+    "Yucheng Wang",
+    "Zhizhong Su"
+  ],
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.41643v1"
+}

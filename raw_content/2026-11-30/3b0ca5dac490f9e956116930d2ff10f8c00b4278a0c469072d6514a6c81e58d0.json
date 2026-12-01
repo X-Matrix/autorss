@@ -1,0 +1,26 @@
+{
+  "title": "Interpreting Driving World Models with Spatial Block-Sparse Features",
+  "link": "https://arxiv.org/abs/2611.41523v1",
+  "published": "2026-11-30T16:15:12Z",
+  "updated": "2026-11-30T16:15:12Z",
+  "summary": "Driving world models (DWMs) unify scene prediction and action generation, but their internal representations remain opaque. Dictionary-based mechanistic interpretability (MI), including Sparse Autoencoders (SAEs), can disentangle language-model activations into interpretable concepts. However, visual driving scenes lack standardised object and relational descriptions that can be linked consistently to dictionary units. We introduce Ego-centric Attributed Road Scene Graph (EARS-Graph), a traceable scene graph representation that grounds dictionary units in spatial entities and quantifies relational fidelity. Extracting spatially coherent concepts remains challenging: Block-Sparse Featurisers (BSFs) group correlated directions into multi-dimensional blocks, but reconstruct tokens independently without coupling object representations across neighbouring tokens. We therefore propose Spatial Block-Sparse Featurisers (spatialBSF), which pairs spatial decoding across neighbouring tokens with residual refinement, updating block selection and coefficients from reconstruction error. We evaluate spatialBSF on NAVSIM across three frozen DWMs: DriveWAM, SimWAM, and DriveLaW. We also contribute multi-layer activation datasets and trained SAE and BSF checkpoints, paired with EARS-Graph semantic references and evaluation code, to support future research on mechanistic interpretability of DWMs. Our eleven-task EARS benchmark evaluates dictionary-unit localisation and the accessibility of relations and object states. spatialBSF achieves the highest mean activation reconstruction fidelity, while EARS rankings vary by dataset and readout. Finally, interventions on spatialBSF blocks shortlisted using EARS-Graph prevent simulated at-fault collisions in two selected SimWAM fitting scenes.",
+  "id": "http://arxiv.org/abs/2611.41523v1",
+  "authors": [
+    "Yide Tao",
+    "Yichen Liu",
+    "Weize Cai",
+    "Maple Shao",
+    "Matthew Willaton",
+    "Mehrtash Harandi",
+    "Hai L. Vu",
+    "Yongqi Dong"
+  ],
+  "categories": [
+    "cs.CV",
+    "cs.AI",
+    "cs.LG",
+    "cs.RO",
+    "eess.SY"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.41523v1"
+}

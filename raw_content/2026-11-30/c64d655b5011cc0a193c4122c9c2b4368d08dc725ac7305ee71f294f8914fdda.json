@@ -1,0 +1,18 @@
+{
+  "title": "FlowStride: Few-Step Flow Matching Policies for Distilling Multi-Gait Humanoid Locomotion",
+  "link": "https://arxiv.org/abs/2611.41600v1",
+  "published": "2026-11-30T16:45:15Z",
+  "updated": "2026-11-30T16:45:15Z",
+  "summary": "Humanoid robots often come with several locomotion controllers, and distilling them offline into a single policy is attractive. The pooled data are multimodal, however, because different experts respond to the same observation with different gaits. Diffusion policies can represent this multimodality, but they need tens of sequential network evaluations per control step, and their stochastic sampling can switch gaits from one step to the next. We present FlowStride, a conditional flow-matching policy for bipedal locomotion that maps a proprioceptive history to short chunks of joint-position targets with a few Euler steps of a deterministic ODE. Its velocity field is parameterised through a denoiser, and a warm-started receding-horizon variant reuses the shifted previous chunk. We prove three properties. A single cold-start Euler step collapses to behaviour cloning. With fixed noise the policy is a Lipschitz feedback law, whereas fresh-noise samplers have an action-jitter floor. The distributional error of warm-starting is bounded in Wasserstein distance. We evaluate on a multi-gait distillation task on the Unitree G1 in MuJoCo, in which a fast and a slow gait expert are pooled into 500,000 offline samples without the signal that distinguishes them. With four network evaluations(14.6x fewer floating-point operations than a 60-step DDPM policy), FlowStride walks in all flat-ground episodes, including at held-out and extrapolated speeds. It tracks velocity best among the learned policies, reproduces both gaits, and switches gait 3.1x less often within an episode than DDPM. Behaviour cloning falls in 18% of the episodes and collapses mostly onto one gait. Under severe unseen perturbations, all distilled policies fail where the experts partially succeed, a limitation we analyse.",
+  "id": "http://arxiv.org/abs/2611.41600v1",
+  "authors": [
+    "Savio Williams",
+    "Siddhanth Ramesh",
+    "Daan Visser"
+  ],
+  "categories": [
+    "cs.RO",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2611.41600v1"
+}
