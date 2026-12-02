@@ -1,0 +1,20 @@
+{
+  "title": "Personalized Query Suggestion via Reinforcement Learning with a Production Search Engine in the Loop",
+  "link": "https://arxiv.org/abs/2612.02013v1",
+  "published": "2026-12-01T15:17:02Z",
+  "updated": "2026-12-01T15:17:02Z",
+  "summary": "Personalized query suggestion guides users toward what to search for by recommending queries tailored to their interests. Most prior work optimizes how appealing a suggested query is, but in production the query should also return search results the user finds valuable. On a large-scale gaming platform with a continually growing catalog, we train a small LLM to generate query suggestions from a user's recent play history via reinforcement learning, with the production search engine as the environment. Each query is rewarded by how well its search results cover the user's future game interests, and the query set is further rewarded for covering them jointly. On unseen users and later time periods, the trained model improves Hit@10 and Recall@10 by 9.5% and 11.3% over the initial model, and training with both rewards improves set-level recall@10 by 9.5%. This shows that a production search engine can serve directly as a training environment for personalized query suggestion, steering suggestions toward better search results.",
+  "id": "http://arxiv.org/abs/2612.02013v1",
+  "authors": [
+    "Nayoung Choi",
+    "Xiaokai Wei",
+    "Shengjian Chen",
+    "Vincent Su",
+    "Jinho D. Choi"
+  ],
+  "categories": [
+    "cs.IR",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.02013v1"
+}
