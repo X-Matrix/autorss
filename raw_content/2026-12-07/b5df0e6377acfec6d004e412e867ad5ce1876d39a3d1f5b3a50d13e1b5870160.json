@@ -1,0 +1,17 @@
+{
+  "title": "Outcome-Gated Reread Credit: Zero-Hyperparameter Token-Level Credit Assignment for Grounded RLVR",
+  "link": "https://arxiv.org/abs/2612.11646v1",
+  "published": "2026-12-07T18:37:06Z",
+  "updated": "2026-12-07T18:37:06Z",
+  "summary": "Group-relative RLVR methods such as GRPO and Dr.GRPO broadcast a single scalar sequence advantage uniformly across every token of a failed rollout. In grounded generation (tool-log reporting, API function calling, retrieval-grounded summarization), most failures are mixed: one unsupported value or distractor-row copy invalidates an otherwise accurate response, so uniform negative updates penalize supported facts and valid syntax alongside the error span. We introduce Asymmetric-Reread-GRPO (ARG), a zero-hyperparameter token-level credit assignment rule for grounded RLVR. ARG leaves successful rollouts ($A_i > 0$), homogeneous groups ($A_i = 0$), and parse failures uniform, invoking a frozen single-pass reread span tagger (zero generated tokens, zero new trainable parameters) solely on syntactically valid mixed-group failures ($A_i < 0$). Given token unsupported probabilities $p_{it} \\in [0, 1]$, ARG applies centered weights $w_{it} = 1 + p_{it} - \\bar{p}_i$, preserving exact mean-one conservation, strict bounds $[1/T_i, 2 - 1/T_i]$, and flat invariance ($p_{it} \\equiv c \\Rightarrow w_{it} \\equiv 1$). Theoretically, failure-only centered credit separates errors from syntax and supported values, whereas circular-shift controls add variance with near-zero signal ($-Δ_p/(T_i-1)$), value-slot masking yields zero within-value separation, and symmetric reweighting adds false-positive variance at twice the cost. Across 252 isolated runs and 102,224 verified predictions (Qwen2.5-1.5B/3B, Llama-3.2-3B, unseen-API calling, and zero-shot RAGTruth), ARG raises accuracy by +7.42 pp ($p_{\\mathrm{Holm}} = 0.039$) and cuts commissions by -8.58 pp on 12/12 seeds ($p_{\\mathrm{Holm}} = 0.0024$) over Uniform, while beating Circular-Shift (-11.10 pp), Value-Span-Only (-10.77 pp), and StringMismatch (-13.31 pp) at 1.39% online overhead and zero collapses.",
+  "id": "http://arxiv.org/abs/2612.11646v1",
+  "authors": [
+    "Jinyuan Zhang"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.11646v1"
+}
