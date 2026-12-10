@@ -1,0 +1,21 @@
+{
+  "title": "HarnessWorld: Learning to Look Ahead for Efficient Recursive Self-Improvement of Agent Harnesses",
+  "link": "https://arxiv.org/abs/2612.15249v1",
+  "published": "2026-12-09T16:27:07Z",
+  "updated": "2026-12-09T16:27:07Z",
+  "summary": "Recursive self-improvement allows agents to automate part of harness design by revising the software that governs how they act. Testing candidate edits across tasks requires repeated model calls and environment interactions. A world model could reduce this cost by predicting edit effects before execution. Yet one-step scores can undervalue edits that enable later gains, and a fixed model may lose accuracy as state and edit distributions shift. We introduce HarnessWorld, which models harness edits as state transitions and jointly predicts agent behavior and task performance. During multi-step lookahead, HarnessWorld proposes follow-up edits from predicted successor states and ranks paths by a weighted average of predicted task scores. It evaluates only the first edit of the highest-scoring path on real tasks and updates its World Model online using observed transitions from accepted and rejected edits. Compared with exhaustive evaluation, HarnessWorld achieves higher overall Task Goal Completion on AppWorld and a higher overall Mean Final Score on ScienceWorld. It reduces scored task executions by over 60% on each benchmark and end-to-end GPU hours by 44.2% on AppWorld and 42.9% on ScienceWorld.",
+  "id": "http://arxiv.org/abs/2612.15249v1",
+  "authors": [
+    "Jiakang Yu",
+    "Yun Chen",
+    "Jian Yang",
+    "Pinyan Lu",
+    "Guanhua Chen"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.CL",
+    "cs.LG"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.15249v1"
+}

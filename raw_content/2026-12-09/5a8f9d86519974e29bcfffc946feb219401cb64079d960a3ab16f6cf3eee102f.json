@@ -1,0 +1,21 @@
+{
+  "title": "When Do Activation Lookups Accelerate Verifiable Inference?",
+  "link": "https://arxiv.org/abs/2612.15055v1",
+  "published": "2026-12-09T14:23:54Z",
+  "updated": "2026-12-09T14:23:54Z",
+  "summary": "An activation lookup can slow down a verifiable transformer when constructing its address or retrying an out-of-range request, outweighing the saved arithmetic. We fuse projection rescaling with address generation, pair exact lookups with finite-sample document-level risk calibration, and isolate three costs in full proofs: address certification, document-level fallback and tensor padding. On in-domain vectors of 32,768 GPT-Neo activations, an exact GELU lookup that derives and certifies its address gives a 1.85x warm BitZ speedup. On Stories15M at 128 tokens, fusion preserves the unfused 15-bit SiLU logits and gives 1.12x first-request and 1.13x warm speedups over native Atlas on 24 articles. On GPT-Neo at 16 tokens, exact GELU lookups on an identical graph layout yield paired warm speedups of 1.231x with BitZ and 1.048x with Akita on four articles. On DistilGPT2, 1,664 calibration-covered channels together trigger retries on all 24 held-out articles. Document-level risk calibration selects 368 channels that hit on all 24 fresh articles, but both matched timing intervals include parity. Holding GELU native and splitting padded projections instead yields 1.147x first and 1.150x warm speedups on eight DistilGPT2 articles at 128 tokens, preserving the complete integer output on all 24. Together, these results show that channel coverage, non-regression calibration, and physical tensor layout govern which operator-level savings survive in the complete prover.",
+  "id": "http://arxiv.org/abs/2612.15055v1",
+  "authors": [
+    "Yuntian Chen",
+    "Tianpei Lu",
+    "Jingjuan Yu",
+    "Weiyuan Tong",
+    "Zhiying Shi"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.CR"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.15055v1"
+}
