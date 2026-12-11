@@ -1,0 +1,23 @@
+{
+  "title": "AgentOpt v0.2 Technical Report: Cost-Efficient Multi-Objective Client-Side Optimization for LLM Agent Systems",
+  "link": "https://arxiv.org/abs/2612.17228v1",
+  "published": "2026-12-10T18:12:47Z",
+  "updated": "2026-12-10T18:12:47Z",
+  "summary": "Choosing a model for each role in an LLM workflow requires comparing complete assignments on task quality and deployment cost. Evaluating every assignment becomes expensive as the number of roles and candidate models grows.   AgentOpt is a framework-agnostic software package for evaluating and selecting LLM agent configurations. It tracks model usage, cost, and latency while evaluating candidate model assignments. Building on the single-objective search in v0.1, v0.2 adds Pareto recommendations over task quality and deployment cost. The core algorithm for these recommendations, Cost-Coupled Gittins (CC-Gittins), uses the coupling between evaluation and deployment costs to decide which assignments to evaluate next. An interactive interface lets developers follow the search and inspect the recommended configurations before choosing one that fits their deployment budget.   Our companion study evaluated CC-Gittins through offline replay on eight benchmarks spanning two to five roles and up to 1,681 candidate assignments. At the checkpoint corresponding to 30% of exhaustive evaluation cost, mean precision against the empirical reference Pareto frontier ranged from 82% to 100%, and mean recall ranged from 65% to 100% across benchmarks. Results for each fixed benchmark matrix were averaged over 20 search seeds.",
+  "id": "http://arxiv.org/abs/2612.17228v1",
+  "authors": [
+    "Yueli He",
+    "Haotai Weng",
+    "Aavyan Kapoor",
+    "Eugene Wu",
+    "Nairen Cao",
+    "Qian Xie"
+  ],
+  "categories": [
+    "cs.LG",
+    "cs.AI",
+    "cs.MA",
+    "cs.SE"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.17228v1"
+}
