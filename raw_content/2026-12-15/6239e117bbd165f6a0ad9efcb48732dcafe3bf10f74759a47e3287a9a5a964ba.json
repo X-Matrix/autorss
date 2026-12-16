@@ -1,0 +1,23 @@
+{
+  "title": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+  "link": "https://arxiv.org/abs/2612.24657v1",
+  "published": "2026-12-15T15:20:21Z",
+  "updated": "2026-12-15T15:20:21Z",
+  "summary": "SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory. We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. CoSearch builds on CoEst, a unified unbiased inner-product estimator with variance and probability bounds that guide codebook design and fusion. As edge information arrives from multiple parents, CoSearch incrementally refines candidate priorities before issuing SSD reads. Independently adjustable point and edge budgets let SSD information compensate for short or absent point codes. With no point codes, CoSearch achieves about twice the geometric-mean QPS of PipeANN at 95% recall for top-100 search while using 60-88% less peak search memory. At matched standard point-code budgets, it performs 15-74% fewer random I/Os than PipeANN.",
+  "id": "http://arxiv.org/abs/2612.24657v1",
+  "authors": [
+    "Kejing Lu",
+    "Zhenpeng Pan",
+    "Yoshiharu Ishikawa",
+    "Chuan Xiao",
+    "Ye Yuan",
+    "Jianbin Qin"
+  ],
+  "categories": [
+    "cs.DB",
+    "cs.AI",
+    "cs.AR",
+    "cs.IR"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.24657v1"
+}
