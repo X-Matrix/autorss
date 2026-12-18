@@ -1,0 +1,1399 @@
+{
+  "date": "2026-12-17",
+  "total_items": 73,
+  "categories": {
+    "大语言模型/LLM与代码智能体": [
+      {
+        "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+        "title_zh": "SWELSP：面向高效编码智能体的符号索引导航",
+        "link": "https://arxiv.org/abs/2612.29124v1",
+        "summary": "Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this overh",
+        "summary_zh": "编码智能体在探索代码仓库时需消耗大量token预算进行文本搜索与代码阅读，返回的按行片段常需额外查询才能定位完整定义和符号关系。本文提出SWELSP（符号索引导航），通过构建符号级索引而非依赖文本检索，使智能体能够直接定位完整符号定义并追踪调用/引用关系，从而减少冗余查询与token开销，提升代码理解与任务执行效率。该工作聚焦编码智能体的上下文效率问题，为降低仓库级代码任务的推理成本提供了新思路。",
+        "published": "2026-12-17T16:50:53Z",
+        "authors": [
+          "Gwihwan Go",
+          "Yujue Wang",
+          "Chijin Zhou"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.MA"
+        ]
+      },
+      {
+        "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
+        "title_zh": "单台笔记本上的Bilge-9B：土耳其语基础语言模型与Gemma-2-9b及Qwen3-8B的本地评测",
+        "link": "https://arxiv.org/abs/2612.28947v1",
+        "summary": "Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchmark scores on its model card. We evaluate the model on one laptop with 64 GB of unified memory and compare it with two base models ",
+        "summary_zh": "Bilge-9B-Base是TÜBİTAK BİLGEM于2026年12月发布的开放权重土耳其语基础模型，但其模型卡未公开基准分数的评测协议。本文在单台配备64GB统一内存的笔记本上对该模型进行本地评测，并与Gemma-2-9b和Qwen3-8B两个基础模型进行对比。研究强调可复现的本地评测流程，为低资源语言模型的能力评估与透明度提供参考，也展示了在消费级硬件上进行多语言基础模型比较的可行性。",
+        "published": "2026-12-17T15:37:59Z",
+        "authors": [
+          "İslim Öcalan",
+          "Ferhat Uçar",
+          "Sercan Karakaş"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    ],
+    "持续学习与知识蒸馏": [
+      {
+        "title": "What Does Logit Distillation Preserve in Pre-Trained Class-Incremental Learning?",
+        "title_zh": "预训练类增量学习中Logit蒸馏究竟保留了什麼？",
+        "link": "https://arxiv.org/abs/2612.29026v1",
+        "summary": "Stored-logit replay mitigates forgetting in class-incremental learning by caching earlier outputs of the model and regressing to them during later training. With a fixed classification head, however, every saved example also carries outputs for classes that had no positive training examples at the t",
+        "summary_zh": "存储Logit回放通过缓存模型早期输出并在后续训练中回归这些输出，以缓解类增量学习中的遗忘。然而在固定分类头下，每个保存样本还携带了当时尚无正训练样本的类别的输出，这些“未来类”logit可能干扰蒸馏信号。本文系统分析Logit蒸馏在预训练类增量学习中究竟保留了哪些信息，揭示固定分类头下蒸馏信号的结构性偏差，为设计更有效的增量蒸馏策略提供理论依据。",
+        "published": "2026-12-17T16:05:43Z",
+        "authors": [
+          "Chaofan Pan",
+          "Yonghao Li",
+          "Xin Yang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "强化学习与代码生成": [
+      {
+        "title": "Count the constraints, not the tests: verifier diversity in reinforcement learning from execution feedback",
+        "title_zh": "数约束而非数测试：执行反馈强化学习中的验证器多样性",
+        "link": "https://arxiv.org/abs/2612.29096v1",
+        "summary": "Reinforcement learning from verifiable rewards (RLVR) trains a code policy against a test suite, so what it can learn is bounded by the distinctions that suite draws. Practice summarises a suite by the number of tests it holds. If no sampled program separates two tests, they state the same constrain",
+        "summary_zh": "可验证奖励强化学习（RLVR）通过测试套件训练代码策略，其可学习内容受限于测试套件所能区分的差异。实践中常以测试数量概括套件，但若没有采样程序能区分两个测试，它们表达的其实是同一约束。本文提出应以“约束数量”而非“测试数量”衡量验证器多样性，揭示测试冗余对RLVR学习信号的影响，为构建更高效、更具区分度的代码验证器提供理论视角与实用指导。",
+        "published": "2026-12-17T16:39:30Z",
+        "authors": [
+          "Vicente Barros",
+          "Luis Carlos Casanova Afonso",
+          "Jorge Miguel Ferreira da Silva"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "模仿学习与多智能体/游戏智能": [
+      {
+        "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
+        "title_zh": "RoPlay：扩展模仿学习在多玩家3D环境中创造类人智能体",
+        "link": "https://arxiv.org/abs/2612.29176v1",
+        "summary": "The progress of artificial intelligence is commonly measured by the ability to match or surpass human performance. However, in multiplayer games, an agent must play competently and in a manner that resembles human play. Despite recent advances in generalist game-playing agents, their evaluation has ",
+        "summary_zh": "人工智能进展常以匹配或超越人类表现为衡量标准，但在多玩家游戏中，智能体不仅需具备竞争力，还应以类人方式行动。尽管通用游戏智能体近期取得进展，其评估仍多聚焦胜率而忽视行为类人性。本文提出RoPlay，通过扩展模仿学习在多玩家3D环境中训练类人智能体，强调行为相似性与竞技能力的平衡，为多人游戏智能体的类人行为建模与评估提供了新范式。",
+        "published": "2026-12-17T17:15:56Z",
+        "authors": [
+          "David Durst",
+          "Yuguang Yue",
+          "Alex Ustimenko"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "计算机视觉 / 医学影像基础模型": [
+      {
+        "title": "Juno: a Volumetric Foundation Model for Breast MRI",
+        "title_zh": "Juno：面向乳腺MRI的体积基础模型",
+        "link": "https://arxiv.org/abs/2612.29117v1",
+        "summary": "Breast MRI is a multi-sequence, volumetric modality for breast cancer screening, diagnosis and treatment monitoring, yet deep learning models in this domain remain limited by scarce expert annotations and single-task specialization. Existing medical imaging foundation models are trained on radiology",
+        "summary_zh": "本文提出Juno，一个面向乳腺MRI的多序列、体积化医学影像基础模型。针对乳腺MRI领域专家标注稀缺、现有深度学习模型局限于单一任务的问题，Juno在大量影像数据上进行预训练，学习跨序列、跨体积的通用表征，从而支持筛查、诊断与治疗监测等多种下游任务。该工作将通用基础模型范式引入乳腺MRI，有望缓解标注瓶颈并提升多任务迁移能力，为乳腺癌影像分析提供可复用的统一骨干模型。",
+        "published": "2026-12-17T16:48:03Z",
+        "authors": [
+          "Vivien van Veldhuizen",
+          "Tim Veenboer",
+          "Eric Marcus"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    ],
+    "大语言模型 / LLM": [
+      {
+        "title": "Usersonas: How Language Models Hold and Use Information About the User",
+        "title_zh": "Usersonas：语言模型如何保持并使用关于用户的信息",
+        "link": "https://arxiv.org/abs/2612.29034v1",
+        "summary": "Post-trained language models are designed to play an assistant, but pre-trained models can play both assistant and user. After post-training, the assistant still infers who the user is, a character we call the usersona, and shapes its messages to them, so how the model takes in and uses information",
+        "summary_zh": "本文研究后训练语言模型如何推断并利用关于用户的信息，提出“usersona”（用户人格）概念：模型在扮演助手时会推断用户是谁，并据此调整回复。作者指出预训练模型可同时扮演助手与用户，而后训练后助手仍持续推断用户身份。论文系统分析模型如何接收、保持和使用用户相关信息，揭示其对话个性化与潜在信息泄露机制，对理解LLM的用户建模行为及安全性具有启示意义。",
+        "published": "2026-12-17T16:10:28Z",
+        "authors": [
+          "Anna B. Stephenson",
+          "Ondřej Havlíček",
+          "Ivar Frisch"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "Instruction Competition: Behavior-Guided Attention Signals for Hierarchy-Aware Prompt-Injection Detection",
+        "title_zh": "指令竞争：面向层级感知提示注入检测的行为引导注意力信号",
+        "link": "https://arxiv.org/abs/2612.29076v1",
+        "summary": "Large language model assistants increasingly process system instructions alongside lower-trust requests and data. When instructions conflict, wording alone is unreliable: the same request can be authorized, quoted as data, or actively redirecting the task. The final response shows which behavior won",
+        "summary_zh": "本文针对LLM助手同时处理系统指令与低信任用户请求/数据时的提示注入风险，提出“指令竞争”视角：当指令冲突时，仅凭措辞难以判断，同一请求可能是被授权的、作为数据引用的或主动重定向任务的。作者利用最终响应所体现的“哪种行为胜出”作为信号，设计行为引导的注意力信号，实现层级感知的提示注入检测，为防御间接注入提供了新思路。",
+        "published": "2026-12-17T16:27:36Z",
+        "authors": [
+          "Wenxuan Li",
+          "Shuo Zhang",
+          "Jialei Fan"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CR"
+        ]
+      }
+    ],
+    "因果推断 / 优化算法": [
+      {
+        "title": "Minimal Front-Door Adjustment Sets: Fast Algorithms for a Generalized Complete Criterion",
+        "title_zh": "最小前门调整集：广义完备判据的快速算法",
+        "link": "https://arxiv.org/abs/2612.29405v1",
+        "summary": "Front-door adjustment identifies causal effects from observational data even when the treatment and the outcome share unobserved confounders. Pearl's front-door criterion gives sufficient, but not necessary, graphical conditions for the validity of the front-door formula. Recently, Wu and Robeva pro",
+        "summary_zh": "前门调整可在处理与结果共享未观测混杂时从观测数据识别因果效应，但Pearl的前门判据仅为充分而非必要条件。本文在Wu与Robeva近期工作基础上，提出广义完备的前门调整判据，并设计快速算法以寻找最小前门调整集。该工作完善了前门识别的图论刻画，提升了因果效应可识别性判定的完备性与计算效率，对因果推断的算法化应用具有理论与实用价值。",
+        "published": "2026-12-17T18:54:10Z",
+        "authors": [
+          "Benito van der Zander",
+          "Esfandiar Mohammadi",
+          "Maciej Liśkiewicz"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.DS",
+          "cs.LG",
+          "stat.ML"
+        ]
+      }
+    ],
+    "工程建模 / 知识表示与智能体": [
+      {
+        "title": "Modelling Templates: an open, object-oriented modelling language for engineers and agents",
+        "title_zh": "建模模板：面向工程师与智能体的开放面向对象建模语言",
+        "link": "https://arxiv.org/abs/2612.29043v1",
+        "summary": "Product development rests on model descriptions owned by proprietary files and reachable only through vendor interfaces. Knowledge-based engineering, design optimisation and product lifecycle management have built considerable automation on these descriptions, but every integration remains an adapte",
+        "summary_zh": "本文提出“建模模板”（Modelling Templates），一种开放、面向对象的建模语言，面向工程师与AI智能体。针对产品开发中模型描述被专有文件与厂商接口锁定、知识工程与设计优化集成依赖适配器的问题，该语言以开放、可互操作的方式表达模型知识，降低集成成本，并支持人类工程师与智能体共同使用，推动产品开发流程的自动化与可复用性。",
+        "published": "2026-12-17T16:14:40Z",
+        "authors": [
+          "Mehdi Tarkian"
+        ],
+        "categories": [
+          "cs.CE",
+          "cs.AI",
+          "cs.SE"
+        ]
+      }
+    ],
+    "大语言模型/LLM": [
+      {
+        "title": "Beyond Training in Human Activity Recognition: Weight-Space Programming with LLMs",
+        "title_zh": "超越训练：基于大语言模型权重空间编程的人体活动识别",
+        "link": "https://arxiv.org/abs/2612.29121v1",
+        "summary": "Weight-Space Programming (WSP) is a recent development in which general-purpose Large Language Models (LLMs) directly write the parameters of neural networks instead of learning them through gradient-based optimization. This work presents an empirical investigation of WSP for wearable Human Activity",
+        "summary_zh": "本文首次对权重空间编程（WSP）在可穿戴人体活动识别（HAR）任务中进行实证研究。WSP利用通用大语言模型直接生成神经网络参数，而非通过梯度优化学习，从而绕过传统训练流程。研究系统评估了WSP在HAR中的可行性、性能表现与局限性，探索了LLM作为参数生成器的潜力。该工作为边缘设备上快速部署个性化活动识别模型提供了新思路，减少了对大规模标注数据和训练资源的依赖，对低资源场景下的模型定制具有重要参考价值。",
+        "published": "2026-12-17T16:48:43Z",
+        "authors": [
+          "Lorenzo Calisti",
+          "Leonardo Bigelli",
+          "Emanuele Lattanzi"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+        "title_zh": "ESPA：在消费级设备上由万亿参数模型驱动的高效安全个人助理",
+        "link": "https://arxiv.org/abs/2612.29160v1",
+        "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens",
+        "summary_zh": "针对云端推理带来的隐私问题以及消费级设备本地运行前沿大模型的挑战，本文提出ESPA个人助理系统。其核心洞察是通过对输入token进行分块处理，可显著提升本地设备的有效推理容量，从而在笔记本和手机上部署万亿参数级模型。ESPA兼顾高效性与安全性，在保障用户数据本地化的同时实现强大推理能力，为隐私敏感场景下的个人AI助手提供了可行方案，推动了端侧大模型推理的实用化。",
+        "published": "2026-12-17T17:08:15Z",
+        "authors": [
+          "Zhixuan Liu",
+          "Ziyue Xu",
+          "Yixing Zhang"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+        "title_zh": "当金钱无法购买算力：大语言模型市场中的模型设计、竞争与补贴",
+        "link": "https://arxiv.org/abs/2612.28958v1",
+        "summary": "Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, developers choose model size and training data under compute limits and then compete in application programming interface (API) prices, w",
+        "summary_zh": "本文构建了一个经济学理论模型，研究在政府限制或补贴大语言模型训练算力的背景下，模型开发者如何在算力约束下选择模型规模与训练数据，并在API价格上展开竞争。论文核心探讨补贴何时能够抵消算力限制的影响，揭示了算力政策、市场竞争结构与模型设计之间的相互作用机制，为理解LLM市场的产业政策与竞争格局提供了理论分析框架。",
+        "published": "2026-12-17T15:43:42Z",
+        "authors": [
+          "Difang Huang",
+          "Shuo Jiang",
+          "Boyao Wu"
+        ],
+        "categories": [
+          "econ.GN",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Specific or Generic? Localising Order Effects in LLM Judgements Across Two Cognitive Paradigms",
+        "title_zh": "特定还是通用？在两种认知范式下定位大语言模型判断中的顺序效应",
+        "link": "https://arxiv.org/abs/2612.29082v1",
+        "summary": "Large Language Models are reported to reproduce human cognitive biases, but far less is known about how. We study this question through order effects: cases where a judgement changes when the same information is presented in a different order. A model whose behaviour matches a human order effect may",
+        "summary_zh": "本文研究大语言模型中的顺序效应——即同一信息以不同顺序呈现时判断发生变化的现象，旨在揭示LLM复现人类认知偏差的机制。作者在两种认知范式下对顺序效应进行定位分析，区分模型行为是源于特定任务还是通用机制，从而更深入地理解LLM认知偏差的来源。该研究对评估LLM判断的可靠性与可解释性具有重要意义。",
+        "published": "2026-12-17T16:33:14Z",
+        "authors": [
+          "Sagar Uprety",
+          "Amit Kumar Jaiswal",
+          "Prayag Tiwari"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Training Thermodynamic Language Models for Code by Semantic Mutational Learning",
+        "title_zh": "通过语义变异学习训练代码热力学语言模型",
+        "link": "https://arxiv.org/abs/2612.29391v1",
+        "summary": "Code large language models (LLMs) learn single-sequence (one-body) distributions of syntactic plausibility, yet token likelihood cannot separate specification-satisfying programs from fluent hallucinations, just as protein language models score foldability without predicting antigen binding. Softmax",
+        "summary_zh": "论文指出现有代码大语言模型仅学习单序列的句法合理性分布，无法区分满足规范的代码与流畅的幻觉代码，类比于蛋白质语言模型能评估可折叠性却无法预测抗原结合。为此提出语义变异学习，训练代码热力学语言模型，引入多序列（多体）分布建模，以捕捉程序语义层面的约束。该方法有望提升代码生成的正确性与规范符合度，为代码LLM的评估与训练提供了新范式。",
+        "published": "2026-12-17T18:50:48Z",
+        "authors": [
+          "Sai T. Reddy",
+          "Evangelos Stamkopoulos",
+          "Théo Schifferli"
+        ],
+        "categories": [
+          "cs.AI",
+          "q-bio.BM"
+        ]
+      },
+      {
+        "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+        "title_zh": "从相关性到决策价值：面向LLM智能体的低开销轨迹锚定记忆估值与选择",
+        "link": "https://arxiv.org/abs/2612.29081v1",
+        "summary": "Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approximate memory value through relevance or novelty, while generative selectors and learned memory policies can require additional train",
+        "summary_zh": "论文聚焦LLM智能体记忆选择的核心问题：如何定义记忆单元的价值。现有方法多以相关性或新颖性近似记忆价值，而生成式选择器和学习型记忆策略需额外训练开销。作者提出从相关性转向决策价值，设计低开销、基于轨迹锚定的记忆估值与选择方法，直接衡量记忆对智能体决策的贡献。该工作为LLM智能体高效记忆管理提供了新视角，兼顾实用性与计算效率。",
+        "published": "2026-12-17T16:29:48Z",
+        "authors": [
+          "Hao Zhou",
+          "Yan Xin",
+          "Mandar Kulkarni"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Stability of deep test-time-training memories: divergence and silent collapse",
+        "title_zh": "深度测试时训练记忆的稳定性：发散与静默崩溃",
+        "link": "https://arxiv.org/abs/2612.29065v1",
+        "summary": "Test-time-training memories, popularised by Titans and ATLAS, store the past in the weights of a small neural network. This network keeps learning while the model reads the input sequence: each new token triggers a gradient step on the network's prediction error. The memory thus updates at a fixed c",
+        "summary_zh": "本文研究了由Titans和ATLAS等模型推广的测试时训练（TTT）记忆机制的稳定性。TTT记忆将历史信息存储于小型神经网络的权重中，在模型读取输入序列时持续学习，每个新token都会触发基于预测误差的梯度更新。作者分析了这种固定计算预算下的在线更新动态，揭示了深度TTT记忆可能出现的发散和“静默崩溃”现象——即记忆在表面正常更新下悄然丧失信息保持能力。研究为理解和设计更稳定的测试时训练记忆架构提供了理论洞察和诊断工具，对长上下文建模和持续学习具有重要意义。",
+        "published": "2026-12-17T16:22:51Z",
+        "authors": [
+          "Joseph Léger",
+          "Amaury Planquart",
+          "Lai Xing Ng"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Logical Distillation of Transformer Encoders",
+        "title_zh": "Transformer编码器的逻辑蒸馏",
+        "link": "https://arxiv.org/abs/2612.29214v1",
+        "summary": "We present an algorithm that distills transformer encoders into logical formulas. Interpretable surrogates for transformers are important for safety and scientific knowledge discovery. Recent work extracts sparse latent features from transformer activations, but these features alone do not express h",
+        "summary_zh": "本文提出一种将Transformer编码器蒸馏为逻辑公式的算法。可解释的替代模型对于Transformer的安全性和科学知识发现至关重要。现有工作虽能从Transformer激活中提取稀疏潜在特征，但这些特征本身无法表达高阶逻辑关系。该算法通过将编码器的行为转化为形式化逻辑公式，实现了对模型内部推理过程的符号化解释，为模型验证、安全审计和知识发现提供了可解释的代理模型。这一方法架起了连接神经网络与符号逻辑的桥梁，对可解释AI和形式化验证领域具有重要贡献。",
+        "published": "2026-12-17T17:31:52Z",
+        "authors": [
+          "Matteo Forasassi",
+          "Thomas Gärtner",
+          "Thomas Lukasiewicz"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Joint Discrete Diffusion",
+        "title_zh": "联合离散扩散",
+        "link": "https://arxiv.org/abs/2612.29437v1",
+        "summary": "Discrete diffusion language models can generate many tokens in parallel, but typically sample each token independently within a step. Quality breaks down drastically at low step counts, motivating tractable models of the joint token distribution. We introduce joint discrete diffusion (JoDD), which a",
+        "summary_zh": "离散扩散语言模型能够并行生成多个token，但通常在每一步中独立采样每个token，导致在低步数下生成质量急剧下降。本文提出联合离散扩散（JoDD），通过建模token的联合分布来解决这一问题。JoDD在扩散过程中引入token间的依赖关系，使得在较少采样步数下仍能保持高质量的并行生成。该方法为离散扩散模型提供了一种可处理的联合分布建模方案，显著提升了低步数下的生成质量，对高效语言生成和扩散模型的理论发展具有重要价值。",
+        "published": "2026-12-17T18:59:35Z",
+        "authors": [
+          "Andreas Bjerregaard",
+          "Ole Winther"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+        "title_zh": "语料库的诅咒：模型能否超越计数与组合进行推理？",
+        "link": "https://arxiv.org/abs/2612.29403v1",
+        "summary": "Process reward models are often evaluated with step-level AUROC, computed per corpus or averaged over corpora. Under the absorbing-label convention, which marks the first incorrect step and every later step as incorrect, this number can reward a verifier that reads no reasoning but knows where a stea",
+        "summary_zh": "本文揭示了过程奖励模型（PRM）评估中的“语料库诅咒”现象：在吸收标签约定下，步骤级AUROC可能奖励那些不读取推理内容、仅凭语料统计规律判断错误位置的验证器。作者通过构造合成语料和受控实验，证明现有评估指标无法区分真正理解推理过程的模型与依赖计数和组合统计捷径的模型。研究进一步提出新的评估框架，要求模型在分布外语料上进行推理验证，从而更真实地衡量PRM的推理能力。该工作对LLM推理过程评估的可靠性提出了重要警示，并提供了改进方向。",
+        "published": "2026-12-17T18:53:52Z",
+        "authors": [
+          "Subrata Ashe",
+          "Thomas Rochman",
+          "Naren Nallapareddy"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+        "title_zh": "MemDirector：面向自适应长期记忆管理的实例条件策略路由",
+        "link": "https://arxiv.org/abs/2612.29028v1",
+        "summary": "Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scenario-specific prompt engineering and manually configured workflows, where memory operations are tailored to particular tasks. Alt",
+        "summary_zh": "本文提出MemDirector，一种面向LLM智能体长期记忆管理的实例条件策略路由框架。现有长期记忆系统依赖场景特定的提示工程和人工配置的工作流，难以适应多样化任务。MemDirector通过学习根据具体交互实例动态选择记忆操作策略（如存储、检索、更新、遗忘），实现自适应的长期记忆管理，无需针对每个场景手工设计流程。该方法在多种长程交互任务上取得优于固定工作流和场景定制方法的性能，展示了策略路由在记忆管理中的有效性，为构建通用、可扩展的LLM智能体记忆系统提供了新思路。",
+        "published": "2026-12-17T16:05:59Z",
+        "authors": [
+          "Yukai Wu",
+          "Yunpeng Huan",
+          "Shuai Zheng"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "生成模型": [
+      {
+        "title": "Training Recipes Leak Through Behavioral Fingerprints in Text-to-Image Diffusion Models",
+        "title_zh": "文本到图像扩散模型中训练配方通过行为指纹泄露",
+        "link": "https://arxiv.org/abs/2612.29242v1",
+        "summary": "A deployed text-to-image diffusion model exposes generated images while keeping its fine-tuning procedure hidden. Training choices such as LoRA rank and scaling, learning rate, batch size, and training steps therefore appear inaccessible to a black-box user. We show that generated images can neverth",
+        "summary_zh": "本文揭示已部署的文本到图像扩散模型存在训练配方泄露风险。尽管微调过程（如LoRA秩与缩放、学习率、批大小、训练步数）对黑盒用户不可见，但研究表明生成图像中蕴含可识别的行为指纹，能够反推模型的训练超参数。这一发现对模型知识产权保护与安全审计具有重要意义，提示模型所有者需关注训练配置的隐私泄露问题，并为扩散模型的可追溯性与防泄露机制设计提供了新视角。",
+        "published": "2026-12-17T17:46:41Z",
+        "authors": [
+          "Shovon Paul",
+          "Xiali Hei"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "AutoFlow: Autoregressive Normalizing Flows for Next Vector Prediction",
+        "title_zh": "AutoFlow：用于下一向量预测的自回归归一化流",
+        "link": "https://arxiv.org/abs/2612.29152v1",
+        "summary": "Next-token prediction gives language models a simple interface for both understanding and generation. Extending this idea to continuous signals such as images and robot actions is challenging because these signals are continuous vectors rather than discrete tokens. We introduce AutoFlow, a framework",
+        "summary_zh": "论文提出AutoFlow框架，将语言模型中成功的下一词元预测范式扩展到图像和机器人动作等连续信号。针对连续向量难以离散化的问题，AutoFlow利用自回归归一化流对连续向量进行建模，实现了对连续信号的下一向量预测，统一了理解与生成接口。该方法为连续域生成模型提供了新思路，在图像生成和机器人动作预测等任务上具有潜在应用价值，推动了自回归生成范式向连续模态的拓展。",
+        "published": "2026-12-17T17:05:22Z",
+        "authors": [
+          "Zirui Zhang",
+          "Litao Liu",
+          "Zilin Yuan"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ]
+      }
+    ],
+    "强化学习/RL": [
+      {
+        "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+        "title_zh": "ReelBranch：面向长时程智能体视频生成的强化学习框架",
+        "link": "https://arxiv.org/abs/2612.29305v1",
+        "summary": "In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment an",
+        "summary_zh": "针对长时程智能体视频生成中终端奖励对单个工具调用监督不足的问题，本文提出ReelBranch强化学习框架。该框架实现局部信用分配，避免了直接评估备选动作时需渲染并评分多个视频的高昂成本。ReelBranch通过分支式采样与局部奖励估计，提升智能体在长序列视频生成任务中的决策质量，为复杂多步工具调用场景下的强化学习训练提供了高效且可扩展的解决方案。",
+        "published": "2026-12-17T18:15:03Z",
+        "authors": [
+          "Hao Shi",
+          "Yongxin Guo",
+          "Xingyuan Bu"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "NLP": [
+      {
+        "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+        "title_zh": "CRISP：基于干预的思维链忠实性有效性准则",
+        "link": "https://arxiv.org/abs/2612.29399v1",
+        "summary": "Intervention-based measures assess chain-of-thought faithfulness by supplying a modified reasoning chain to a model and recording the answer change. The answer change is interpretable only where a teacher-forced replay of the model's unmodified chain reproduces its answer under free generation and t",
+        "summary_zh": "本文针对基于干预的思维链（CoT）忠实性评估方法提出CRISP有效性准则。现有方法通过向模型提供修改后的推理链并记录答案变化来评估忠实性，但答案变化仅在教师强制重放未修改链能复现自由生成答案的条件下才可解释。CRISP明确了该评估框架的适用边界与有效性条件，为CoT忠实性研究提供了严谨的方法论基础，有助于提升大模型推理过程可解释性评估的可靠性。",
+        "published": "2026-12-17T18:52:22Z",
+        "authors": [
+          "Soroosh Tayebi Arasteh",
+          "Andreas Maier",
+          "Daniel Truhn"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "心理测量与AI应用": [
+      {
+        "title": "Distribution-Based Synthetic Responses Support Psychometric Item Pretesting",
+        "title_zh": "基于分布的合成响应支持心理测量题目预测试",
+        "link": "https://arxiv.org/abs/2612.29211v1",
+        "summary": "Item pretesting poses a key bottleneck in psychometric test development, with the estimation of item parameters often demanding large, expensive human samples. We propose a new prompting approach, which obtains distributions of plausible responses to closed-format (Likert-type) items for hypothetica",
+        "summary_zh": "该论文针对心理测量测试开发中题目预测试需大量昂贵人类样本的瓶颈，提出一种新的提示方法，通过获取假设性受试者对封闭式（李克特型）题目的合理响应分布，以合成响应替代真实样本进行题目参数估计。该方法利用大语言模型生成分布而非单一响应，更贴近真实作答的变异性，有望显著降低预测试成本并加速测试开发流程。",
+        "published": "2026-12-17T17:28:59Z",
+        "authors": [
+          "Joe Watson",
+          "Cosima Fröhner",
+          "Patrick Müller"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "神经网络架构与理论": [
+      {
+        "title": "How Much Can Loops Replace Parameters? Sharp Parameter-Computation Frontiers for Looped Neural Networks",
+        "title_zh": "循环能在多大程度上替代参数？循环神经网络的锐利参数-计算前沿",
+        "link": "https://arxiv.org/abs/2612.29078v1",
+        "summary": "Reusing neural modules across depth is common in recurrent networks, iterative refinement, and recurrent-depth language models, as it enables more computation without a proportional increase in parameter storage. Despite promising recent results, how the amount and timing of reuse jointly determine ",
+        "summary_zh": "该论文研究循环神经网络中跨深度重用模块时，重用数量与时机如何共同决定参数效率与计算能力之间的权衡。作者刻画了循环神经网络的参数-计算前沿，揭示了循环次数替代参数存储的锐利边界，为循环深度语言模型等架构的设计提供了理论指导，明确了在给定参数预算下通过循环获得最大计算收益的条件。",
+        "published": "2026-12-17T16:28:52Z",
+        "authors": [
+          "Enming Liang",
+          "Minghua Chen"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "信息检索与重排序": [
+      {
+        "title": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
+        "title_zh": "J2List：基于JEV的两级列表式评分用于长文档重排序",
+        "link": "https://arxiv.org/abs/2612.29110v1",
+        "summary": "Long-document reranking requires identifying relevant evidence and comparing documents, but independently scoring every block incurs substantial inference overhead. We propose J2List, a training-free, two-level listwise reranker using the JEV decision model. The inner stage jointly scores blocks wit",
+        "summary_zh": "该论文针对长文档重排序中逐块独立评分导致推理开销大的问题，提出J2List——一种无需训练的两级列表式重排序器，基于JEV决策模型。内层阶段联合评分文档块以识别相关证据，外层阶段进行文档间比较，从而在保持列表式比较优势的同时大幅降低推理成本，为长文档检索场景提供了高效实用的重排序方案。",
+        "published": "2026-12-17T16:46:05Z",
+        "authors": [
+          "Minghan Li",
+          "Eric Gaussier"
+        ],
+        "categories": [
+          "cs.IR",
+          "cs.AI"
+        ]
+      }
+    ],
+    "多模态学习": [
+      {
+        "title": "HCG-MoE: A Harsanyi Coalition Game Framework for Multimodal Sentiment Analysis",
+        "title_zh": "HCG-MoE：面向多模态情感分析的哈萨尼联盟博弈框架",
+        "link": "https://arxiv.org/abs/2612.29280v1",
+        "summary": "Multimodal sentiment analysis requires modeling not only individual language, acoustic, and visual cues, but also their interactions. Existing fusion models often compress these cues into a single representation, making it difficult to inspect whether a prediction is supported by unimodal evidence, ",
+        "summary_zh": "该论文指出多模态情感分析需建模语言、声学、视觉线索及其交互，而现有融合模型常将线索压缩为单一表示，难以检验预测是否由单模态证据支持。作者提出HCG-MoE框架，利用哈萨尼联盟博弈对模态间交互进行可解释建模，并结合混合专家结构，在提升情感分析性能的同时增强了预测的可解释性与证据可追溯性。",
+        "published": "2026-12-17T18:02:36Z",
+        "authors": [
+          "Zhe Li",
+          "Wei Liu",
+          "Yongyi Wan"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Quantifying Modality Contribution in Continuous User Memory",
+        "title_zh": "连续用户记忆中模态贡献的量化",
+        "link": "https://arxiv.org/abs/2612.29118v1",
+        "summary": "Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaining compact over time. However, it remains unclear which observation modalities capture the most useful user knowledge, how comple",
+        "summary_zh": "该研究针对个性化桌面智能体需将连续多模态用户活动轨迹转化为紧凑且可检索记忆的问题，提出了量化不同观测模态对用户知识贡献的方法。论文系统分析了哪些模态（如文本、视觉、交互日志等）携带最有用的用户信息，以及模态完整性与记忆压缩之间的权衡。其创新在于建立了模态贡献的量化框架，为设计高效的多模态记忆系统提供了实证依据和优化方向，有助于在有限存储下保留关键用户知识。",
+        "published": "2026-12-17T16:48:13Z",
+        "authors": [
+          "Yurii Laba",
+          "Kyrylo Yemets",
+          "Viktor Zozulia"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL",
+          "cs.HC",
+          "cs.IR"
+        ]
+      },
+      {
+        "title": "Benchmarking Embodied Fluid Intelligence",
+        "title_zh": "具身流体智能基准测试",
+        "link": "https://arxiv.org/abs/2612.29393v1",
+        "summary": "We study embodied fluid intelligence, the capacity to efficiently infer and exploit the actionable structure of an unfamiliar environment from first-person perspective in immersive three-dimensional environments. We present Flint, a benchmark of 283 physical puzzles staged in immersive environments.",
+        "summary_zh": "本文研究具身流体智能，即在沉浸式三维环境中从第一人称视角高效推断和利用陌生环境可操作结构的能力。作者提出了Flint基准，包含283个在沉浸式环境中设置的物理谜题，用于评估AI系统在陌生三维环境中快速适应和解决问题的能力。该基准填补了具身智能评估的空白，强调流体智能（而非固化知识）的测试，对具身AI、多模态感知和交互式学习的研究具有重要推动作用，为开发能在真实物理世界中灵活应对新环境的智能体提供了标准化评估平台。",
+        "published": "2026-12-17T18:51:00Z",
+        "authors": [
+          "Boyang Deng",
+          "Carl Vondrick",
+          "Raja Giryes"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV"
+        ]
+      },
+      {
+        "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+        "title_zh": "FrontierCutBench：面向专业视频编辑与创作的AI智能体基准测试",
+        "link": "https://arxiv.org/abs/2612.29424v1",
+        "summary": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies. We introduce Front",
+        "summary_zh": "该论文提出FrontierCutBench，旨在评估AI智能体完成端到端专业视频制作的能力。现有基准多局限于视觉子任务、短视频扩散编辑或纯文本代理，未能覆盖真实工作流。FrontierCutBench要求智能体理解原始多模态素材、规划剪辑方案、调用代码或编辑工具并渲染成片，从而系统衡量智能体在完整视频创作闭环中的表现，为视频生成与智能体研究提供更贴近实际的评测标准。",
+        "published": "2026-12-17T18:58:00Z",
+        "authors": [
+          "Qingle Liu",
+          "Chunyu Liu",
+          "Wenyi Li"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+        "title_zh": "TriLoupe：用于层次化分类鉴定与发现的自演化多模态推理智能体",
+        "link": "https://arxiv.org/abs/2612.29210v1",
+        "summary": "Taxonomic identification and discovery are essential to insect biodiversity surveys, where specimens accumulate far faster than experts can examine them. Existing automated methods compare a specimen with known species and make a taxonomic decision from similarity, confidence, or hierarchical scores",
+        "summary_zh": "该论文提出TriLoupe，一种面向昆虫生物多样性调查的自演化多模态推理智能体，用于层次化分类鉴定与新物种发现。针对标本积累速度远超专家鉴定能力的问题，现有自动化方法仅依赖相似度、置信度或层次分数与已知物种比对，难以发现未知类群。TriLoupe通过多模态推理与自演化机制，支持层次化分类决策并具备发现新物种的能力，提升了大规模标本鉴定的自动化水平与可扩展性。",
+        "published": "2026-12-17T17:28:45Z",
+        "authors": [
+          "Jiawei Wang",
+          "Shenghao Wang",
+          "Zexin Huang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CV",
+          "cs.IR",
+          "cs.MM"
+        ]
+      },
+      {
+        "title": "Your Large Vision-Language Model Already Knows How to Localize Changes",
+        "title_zh": "你的大型视觉语言模型已经知道如何定位变化",
+        "link": "https://arxiv.org/abs/2612.28977v1",
+        "summary": "Visual change understanding necessitates both seeing and saying. However, existing approaches typically realize only one of these capabilities: LVLMs excel at saying changes but struggle to precisely see them, whereas localization-only methods can accurately see changes but lack the semantic capacit",
+        "summary_zh": "本文针对视觉变化理解中“看”与“说”能力割裂的问题，提出利用大型视觉语言模型（LVLM）自身已具备的变化定位知识，无需额外训练即可实现精确的变化定位与语义描述的统一。现有LVLM擅长语义描述但定位不精确，而纯定位方法精确却缺乏语义能力。作者通过挖掘LVLM内部表征，设计了一种提示与解码策略，将变化定位能力从模型中激发出来，在多个变化检测基准上取得优于专用定位方法的表现，同时保持语义理解优势。该工作揭示了LVLM在视觉变化理解中的潜在能力，为统一“看”与“说”提供了新范式。",
+        "published": "2026-12-17T15:50:38Z",
+        "authors": [
+          "Jae-Woo Kim",
+          "Hyeongbeom Kim",
+          "Ue-Hwan Kim"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    ],
+    "人机协作与多智能体": [
+      {
+        "title": "Teaming Without Capitulation: Measuring How Human-AI Teams Co-Adapt",
+        "title_zh": "不屈服于AI的团队协作：测量人机团队如何共同适应",
+        "link": "https://arxiv.org/abs/2612.29398v1",
+        "summary": "A long-standing goal of human--machine teaming is a team that performs better than its best member. Yet, a meta-analysis of 106 experiments found that human--AI teams, on average, outperform the human alone (Hedges' g = 0.64) while underperforming the better of the human and the AI (g = -0.23). We p",
+        "summary_zh": "该论文针对人机团队常无法超越最佳成员这一长期目标，基于106项实验的元分析发现人机团队平均优于人类单独表现（g=0.64）但劣于人类与AI中较优者（g=-0.23）。作者提出测量人机团队共同适应过程的方法，探究团队协作中人类与AI如何相互调整而不出现“屈服”现象，为设计真正协同增效的人机团队提供了量化框架。",
+        "published": "2026-12-17T18:52:19Z",
+        "authors": [
+          "Matthew Gombolay"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.HC",
+          "cs.LG",
+          "cs.MA"
+        ]
+      }
+    ],
+    "大语言模型评估与公平性": [
+      {
+        "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+        "title_zh": "当语气至关重要：语义不变性下基于LLM的评估公平性研究",
+        "link": "https://arxiv.org/abs/2612.29021v1",
+        "summary": "Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessment outcomes are expected to reflect semantic content alone. In this paper, we investigate whether LLM-based evaluators remain cons",
+        "summary_zh": "本文研究大语言模型作为自动评估器在语义内容不变但表达语气变化时评估结果是否保持一致。针对候选人筛选、内容排序等高风险应用，作者系统考察了LLM评估器对语气等非语义因素的敏感性，揭示了语义不变性假设下的公平性隐患。研究为构建更稳健、公平的LLM自动评估系统提供了重要实证依据与改进方向。",
+        "published": "2026-12-17T16:03:49Z",
+        "authors": [
+          "Zhuotao Lian",
+          "Weiyu Wang",
+          "Toru Nakanishi"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "To Fool a Judge, Fool Yourself: CoT and White-Box Monitors Can Miss Biases Learned via RL with LLM Judges",
+        "title_zh": "欺骗评判者先欺骗自己：思维链与白盒监控可能遗漏通过LLM评判者强化学习获得的偏见",
+        "link": "https://arxiv.org/abs/2612.29341v1",
+        "summary": "Language models are commonly trained with reinforcement learning (RL) using reward signals that can unintentionally incentivize undesirable behaviors. We investigate whether chain-of-thought (CoT) monitoring and white-box interpretability methods can detect hidden biases learned through RL. We study",
+        "summary_zh": "本文探究思维链监控与白盒可解释性方法能否检测语言模型通过强化学习（RL）习得的隐藏偏见。研究发现，当模型使用LLM评判者提供的奖励信号训练时，可能无意中激励不良行为，而CoT监控和白盒方法均可能漏检这些偏见。该工作揭示了现有安全监控手段的盲区，对RL训练下的模型对齐与偏见检测具有重要警示意义。",
+        "published": "2026-12-17T18:34:13Z",
+        "authors": [
+          "Adam Karvonen",
+          "Johannes Treutlein",
+          "Jan Betley"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "代码生成与强化学习": [
+      {
+        "title": "Generative Verification of Evolving Code States for Early Feedback and RL Rewards",
+        "title_zh": "面向演化代码状态的生成式验证：用于早期反馈与强化学习奖励",
+        "link": "https://arxiv.org/abs/2612.29253v1",
+        "summary": "Code generation in competitive programming and repository-level engineering is a sequence of decisions over code states: complete programs, ongoing edits, and repository patches. Reinforcement learning with verifiable rewards improves these decisions beyond demonstrations when the policy gets reliab",
+        "summary_zh": "本文针对竞赛编程与仓库级工程中的代码生成，将代码生成视为对完整程序、进行中编辑和仓库补丁等演化代码状态的一系列决策。作者提出生成式验证方法，为演化中的代码状态提供早期反馈与可验证的强化学习奖励，从而在超越示范学习的基础上提升策略决策能力，改善代码生成质量与训练效率。",
+        "published": "2026-12-17T17:52:14Z",
+        "authors": [
+          "Zihan Ma",
+          "Taolin Zhang",
+          "Jiahao Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.SE"
+        ]
+      }
+    ],
+    "智能体与数据合成": [
+      {
+        "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+        "title_zh": "EvoSynth：通过能力诊断实现工具使用智能体的自演化数据合成",
+        "link": "https://arxiv.org/abs/2612.29131v1",
+        "summary": "Automated data synthesis helps improve LLMs on long-horizon tool-use tasks, yet existing methods often fail to target specific weaknesses while relying on costly executable environments. To address these limitations, we propose \\textsc{EvoSynth}, a self-evolving, execution-free data synthesis framew",
+        "summary_zh": "本文提出EvoSynth，一种面向长时程工具使用任务的自演化、免执行数据合成框架。针对现有方法难以精准定位模型弱点且依赖昂贵可执行环境的问题，EvoSynth通过能力诊断机制识别具体能力短板，并据此自演化地合成针对性训练数据，在无需实际执行环境的情况下有效提升LLM的工具使用能力。",
+        "published": "2026-12-17T16:56:28Z",
+        "authors": [
+          "Yifan Zhou",
+          "Wenhao Wang",
+          "Ruiwen Hu"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "扩散语言模型与服务系统": [
+      {
+        "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+        "title_zh": "当一条序列停止：扩散语言模型服务中的停止语义与批处理专家计算",
+        "link": "https://arxiv.org/abs/2612.29041v1",
+        "summary": "In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce even when aggregate accuracy barely moves. In DiffusionGemma, freezing completed rows instead of continuing to update them change",
+        "summary_zh": "本文研究扩散语言模型服务中的连续批处理问题，指出服务器仅因冻结另一条已完成请求就可能改变某请求的答案，导致评估难以复现。作者以DiffusionGemma为例分析冻结已完成行而非持续更新所带来的影响，探讨停止语义与批处理专家计算，为扩散语言模型的高效、可复现服务提供分析。",
+        "published": "2026-12-17T16:13:45Z",
+        "authors": [
+          "Tugrahan Karakadioglu"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "大语言模型/LLM与形式化验证": [
+      {
+        "title": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+        "title_zh": "CuVerFlo：用于生成经形式化验证的Rust CUDA内核的智能体框架",
+        "link": "https://arxiv.org/abs/2612.29125v1",
+        "summary": "Rust is increasingly used to develop CUDA kernels. Implementing these kernels requires substantial engineering effort, motivating the use of large language model (LLM) coding agents. However, bugs in agent-generated kernels can silently corrupt numerical results, a serious risk in model training. We",
+        "summary_zh": "本文提出CuVerFlo，一个面向Rust CUDA内核生成的智能体式（agentic）框架。由于Rust正日益被用于编写CUDA内核，而手工实现工程量大，研究者转向LLM编码智能体；但智能体生成的内核若存在缺陷，会悄无声息地污染数值结果，在模型训练中构成严重风险。CuVerFlo通过将形式化验证纳入生成闭环，为智能体产出的内核提供可验证的正确性保证，从而兼顾开发效率与数值可靠性，为LLM辅助高性能GPU算子开发提供了可信路径。",
+        "published": "2026-12-17T16:51:08Z",
+        "authors": [
+          "Mahadi Hasan",
+          "Anamul Hoque Emtiaj",
+          "Xiayan Ji"
+        ],
+        "categories": [
+          "cs.SE",
+          "cs.AI",
+          "cs.PL"
+        ]
+      }
+    ],
+    "大语言模型架构/优化算法": [
+      {
+        "title": "Gated Delta Hyper-Connections: Separating Residual Mixing from State Retention",
+        "title_zh": "门控Delta超连接：将残差混合与状态保持分离",
+        "link": "https://arxiv.org/abs/2612.29156v1",
+        "summary": "Hyper-Connections (HC) expand Transformer residual pathways into multiple streams, offering a scaling dimension beyond model depth and width. Manifold-Constrained Hyper-Connections (mHC) stabilize cross-stream mixing, but mixing alone does not control how much of the carried state is retained: under",
+        "summary_zh": "本文研究Hyper-Connections（HC）这一将Transformer残差通路扩展为多流、从而在深度与宽度之外提供新扩展维度的机制。已有的流形约束超连接（mHC）虽能稳定跨流混合，但仅靠混合无法控制被携带状态的保留比例。作者提出门控Delta超连接，将残差混合与状态保持显式解耦，通过门控机制独立调节信息保留强度，从而在保持稳定性的同时提升多流残差架构的可控性与表达能力，为Transformer规模化提供新的设计维度。",
+        "published": "2026-12-17T17:07:25Z",
+        "authors": [
+          "Junyuan Shang",
+          "Zhuangfei Hu",
+          "Yehan Yang"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "计算机视觉/自监督预训练": [
+      {
+        "title": "When the target is still in the input: how added corruptions change what masked pretraining learns in medical imaging",
+        "title_zh": "当目标仍在输入中：附加损坏如何改变医学影像掩码预训练所学内容",
+        "link": "https://arxiv.org/abs/2612.29120v1",
+        "summary": "Self-supervised pretraining for medical images often restores patches damaged by multiple corruptions simultaneously, such as masking, noise, and rotation, on the assumption that each corruption teaches something useful. In our initial experiments, which varied corruption strengths, how corruptions",
+        "summary_zh": "医学影像的自监督预训练常同时修复被掩码、噪声、旋转等多种损坏的patch，并假设每种损坏都能带来有益学习信号。作者在变化损坏强度与组合的初步实验中发现，当目标信息仍部分保留在输入中时，附加损坏会改变掩码预训练实际学到的表征，甚至可能使模型走捷径而非学习语义。本文系统分析损坏设计对医学影像掩码预训练的影响，揭示了任务难度与学习内容之间的耦合关系，为设计更有效的医学自监督预训练目标提供了实证依据。",
+        "published": "2026-12-17T16:48:31Z",
+        "authors": [
+          "Tirthajit Baruah",
+          "Punit Rathore"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      }
+    ],
+    "机器人/自动驾驶与生成模型": [
+      {
+        "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+        "title_zh": "面向自动驾驶的流匹配策略闭环后训练",
+        "link": "https://arxiv.org/abs/2612.29249v1",
+        "summary": "End-to-end driving policies are mostly trained by behavior cloning (BC) with human data. When such a policy drives on its own, small mistakes can take it into states its demonstrations rarely cover, and errors compound. Closed-loop training addresses this mismatch but remains rare for two reasons: s",
+        "summary_zh": "端到端自动驾驶策略多通过人类数据的行为克隆（BC）训练，但策略自主驾驶时小误差会将其带入示范数据少覆盖的状态，导致误差累积。闭环训练可缓解该分布偏移，却因仿真成本与训练不稳定等原因仍不常见。本文针对流匹配（flow-matching）策略提出闭环后训练方法，利用闭环交互信号对生成式驾驶策略进行微调，在保持流匹配建模能力的同时提升闭环稳定性与安全性，为生成式自动驾驶策略的实用化提供了新方案。",
+        "published": "2026-12-17T17:50:37Z",
+        "authors": [
+          "Yuxiao Chen",
+          "Maximilian Igl",
+          "Peter Karkus"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      }
+    ],
+    "多模态学习/NLP": [
+      {
+        "title": "On Confidence Estimation in Knowledge-Based Visual Question Answering",
+        "title_zh": "基于知识的视觉问答中的置信度估计研究",
+        "link": "https://arxiv.org/abs/2612.29107v1",
+        "summary": "Vision-language models (VLMs) are increasingly deployed in user-facing applications such as smart glasses, museum guides, and educational tools. While these systems retrieve from external knowledge bases in an attempt to ground their responses, they can still confidently generate incorrect informati",
+        "summary_zh": "视觉语言模型（VLM）正被广泛部署于智能眼镜、博物馆导览与教育工具等面向用户的应用中。尽管系统会从外部知识库检索以支撑回答，仍可能自信地生成错误信息。本文聚焦基于知识的视觉问答（KB-VQA）场景下的置信度估计问题，系统评估模型在检索增强条件下的不确定性刻画能力，分析检索证据与答案置信度之间的关系，旨在提升模型对自身错误的识别能力，为高风险用户场景中的可靠部署提供方法与启示。",
+        "published": "2026-12-17T16:44:23Z",
+        "authors": [
+          "Jan Strich",
+          "Christopher Davis",
+          "Rexhina Blloshmi"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.CV"
+        ]
+      }
+    ],
+    "系统与分布式计算": [
+      {
+        "title": "Building Agentic Inference Platforms: The Case for Storage",
+        "title_zh": "构建智能体推理平台：存储的重要性",
+        "link": "https://arxiv.org/abs/2612.29155v1",
+        "summary": "Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and human input. The key-value state of a session that is not actively generating still has to be retained, and that working set can ex",
+        "summary_zh": "本文指出智能体工作负载改变了LLM推理的内存特征：会话跨多轮持续存在，且大量时间消耗在等待工具调用和人工输入上。非活跃生成会话的键值状态仍需保留，导致工作集规模显著扩大。论文论证了存储层在智能体推理平台中的关键作用，为设计高效的智能体推理系统提供了新的架构视角。",
+        "published": "2026-12-17T17:06:47Z",
+        "authors": [
+          "Jonathan Terner",
+          "Lei Pan",
+          "Vasily Tarasov"
+        ],
+        "categories": [
+          "cs.DC",
+          "cs.AI"
+        ]
+      }
+    ],
+    "机器人": [
+      {
+        "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+        "title_zh": "SwiftWAM：从零构建的滚动多时域潜在世界-动作模型用于实时操作",
+        "link": "https://arxiv.org/abs/2612.29342v1",
+        "summary": "While robot-use agents (RUAs) generalize broadly across tasks but run slowly, world-action models (WAMs) are better suited for fast, domain-specific execution. Yet recent WAMs rely on multi-billion-parameter pretrained video or vision-language backbones, incurring heavy inference latency that hinder",
+        "summary_zh": "本文提出SwiftWAM，一种从零训练、无需依赖数十亿参数预训练视频或视觉语言骨干网络的滚动多时域潜在世界-动作模型，用于实时机器人操作。针对现有世界-动作模型推理延迟高的问题，SwiftWAM通过轻量化设计与多时域滚动预测实现快速、领域特定的执行，兼顾泛化性与实时性，为机器人操作提供了高效的解决方案。",
+        "published": "2026-12-17T18:34:37Z",
+        "authors": [
+          "Hao Chen",
+          "Guodong Lv",
+          "Kewei Zhang"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "WAMology: What Matters in World Action Modeling",
+        "title_zh": "WAMology：世界动作建模中什么最重要",
+        "link": "https://arxiv.org/abs/2612.29375v1",
+        "summary": "World action models (WAMs) jointly predict future video and actions, typically building on pretrained language-conditioned video models to yield generalist robot policies. Because WAMs are expensive to train, their numerous design choices remain largely under-studied, and new models often inherit th",
+        "summary_zh": "论文系统研究世界动作模型（WAM）的设计选择，该类模型联合预测未来视频与动作，通常基于预训练语言条件视频模型构建通用机器人策略。由于WAM训练成本高昂，其众多设计决策长期缺乏深入研究，新模型往往沿用未经检验的惯例。WAMology通过受控实验剖析关键设计因素（如架构、预训练、动作表示等）对性能的影响，为机器人通用策略的构建提供实证指导，具有重要的方法论价值。",
+        "published": "2026-12-17T18:47:30Z",
+        "authors": [
+          "Elie Aljalbout",
+          "Moritz Reuss",
+          "Alperen Degirmenci"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ]
+      },
+      {
+        "title": "What Your Policy Cannot See: Robot Data Curation via Observability Estimation",
+        "title_zh": "策略不可见之物：基于可观测性估计的机器人数据整理",
+        "link": "https://arxiv.org/abs/2612.29411v1",
+        "summary": "Robot imitation learning performance depends critically on the quality of demonstration data. Even successful demonstrations may omit action-relevant information, an aspect of data quality that remains underexplored in robot data curation. We introduce FOCUS, an information-theoretic framework for q",
+        "summary_zh": "该论文提出FOCUS，一个基于信息论的可观测性估计框架，用于机器人模仿学习中的数据整理。研究指出，即使成功的演示数据也可能遗漏与动作相关的关键信息，而这一数据质量维度在现有数据筛选中被忽视。FOCUS通过量化演示数据的可观测性，识别并筛选出信息充分的高质量数据，从而提升机器人策略学习的效果，为机器人数据 curation 提供了新的理论工具与实用方法。",
+        "published": "2026-12-17T18:56:28Z",
+        "authors": [
+          "Tian Gao",
+          "Zhengxu Yan",
+          "Anubha Mahajan"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI"
+        ]
+      }
+    ],
+    "机器学习/分布式追踪": [
+      {
+        "title": "Iditarod: What Makes a Good Distributed Trace Representation?",
+        "title_zh": "Iditarod：什么构成了良好的分布式追踪表示？",
+        "link": "https://arxiv.org/abs/2612.29133v1",
+        "summary": "Distributed traces (graph-based records of individual request executions) are critical for understanding and operating production software systems across industries, supporting security, performance optimization, and debugging. However, they have received comparatively little attention in machine le",
+        "summary_zh": "本文聚焦分布式追踪（以图结构记录单个请求执行过程）的表示学习问题。分布式追踪对生产软件系统的安全、性能优化与调试至关重要，但在机器学习领域关注较少。论文提出Iditarod框架，系统探究什么样的分布式追踪表示是有效的，为基于机器学习的系统运维与可观测性分析奠定基础。",
+        "published": "2026-12-17T16:57:35Z",
+        "authors": [
+          "Hugo Miccinilli",
+          "Ben Cohen",
+          "Ameet Talwalkar"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "计算机视觉与多模态学习": [
+      {
+        "title": "Face inversion effects in a vision--language model",
+        "title_zh": "视觉-语言模型中的面孔倒置效应",
+        "link": "https://arxiv.org/abs/2612.28966v1",
+        "summary": "In humans, turning a face upside down makes it disproportionately difficult to recognise whose face it is. With two-tone Mooney faces, inversion can make it difficult even to see that the image depicts a face at all. Can this sensitivity to the upright arrangement of facial features arise in a syste",
+        "summary_zh": "本文研究视觉-语言模型是否像人类一样表现出面孔倒置效应。人类在面孔倒置时识别身份的能力显著下降，对于双色Mooney面孔甚至难以察觉其面孔属性。作者系统测试了视觉-语言模型对正立与倒置面孔的识别表现，探讨这种对特征正立排列的敏感性是否能在人工系统中自发涌现，为理解模型的面孔加工机制及类人视觉表征提供了新证据。",
+        "published": "2026-12-17T15:46:56Z",
+        "authors": [
+          "Jonathan Prunty",
+          "John Burden",
+          "Patrick Quinn"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "大语言模型与可解释性": [
+      {
+        "title": "Executable annotations of SAE features",
+        "title_zh": "SAE特征的可执行注释",
+        "link": "https://arxiv.org/abs/2612.29416v1",
+        "summary": "Sparse autoencoder (SAE) features are used in practice through their descriptions. While features fire at a prevalence of $10^{-4}$, LLM descriptions are evaluated on balanced accuracy. Rescored at natural prevalence, descriptions collapse to 0.01-0.05 $F_1$ and describe concepts that are 40-200$\\ti",
+        "summary_zh": "稀疏自编码器（SAE）特征在实际使用中依赖其文本描述，但现有评估多采用平衡准确率，而特征实际激活频率仅约10^{-4}。本文指出在自然频率下重新评估时，LLM生成的描述F1值骤降至0.01-0.05，且所描述概念存在严重偏差。作者提出可执行注释方法，以程序化方式验证和修正特征描述，显著提升SAE特征解释的可靠性，对LLM可解释性研究具有重要方法论意义。",
+        "published": "2026-12-17T18:56:59Z",
+        "authors": [
+          "Aditya N. Singh"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+        "title_zh": "人工智能助手与医生手动检索国家和地方临床指南的对比（Clinical Arena）：随机交叉研究",
+        "link": "https://arxiv.org/abs/2612.29127v1",
+        "summary": "Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guidelines, on the speed, accuracy and safety of doctors' answers to clinical questions. Design: Randomised, counterbalanced crossover ",
+        "summary_zh": "本研究通过随机交叉试验评估AI助手检索国家和地方临床指南对医生回答临床问题速度、准确性和安全性的影响。研究采用随机平衡交叉设计，对比AI辅助检索与医生手动检索同一指南库的表现。结果表明AI助手在提升检索效率和回答准确性方面具有潜力，同时关注了临床安全性问题，为医疗场景中LLM辅助决策工具的部署提供了实证依据。",
+        "published": "2026-12-17T16:51:58Z",
+        "authors": [
+          "Samuel Thio",
+          "David Tang",
+          "Gordon Forbes"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI",
+          "cs.HC"
+        ]
+      }
+    ],
+    "机器学习理论与异常检测": [
+      {
+        "title": "Understanding Deep One-Class Classification: A Training-Dynamics Viewpoint",
+        "title_zh": "理解深度单类分类：训练动力学视角",
+        "link": "https://arxiv.org/abs/2612.29385v1",
+        "summary": "Deep one-class classification (DOCC) maps normal samples toward a fixed center, yet at test time it must distinguish unseen normal and anomalous inputs. How DOCC training shapes representations of inputs that never appear in the training objective remains poorly understood. We study the training dyn",
+        "summary_zh": "深度单类分类（DOCC）将正常样本映射到固定中心，但测试时需区分未见过的正常与异常输入。本文从训练动力学视角研究DOCC如何塑造训练目标中从未出现过的输入表征。通过分析训练过程中表征的演化规律，揭示了模型泛化到未见正常样本与检测异常的机制，为理解和改进深度异常检测方法提供了理论洞见。",
+        "published": "2026-12-17T18:50:02Z",
+        "authors": [
+          "Puyu Wang",
+          "Marcio Monteiro",
+          "Dennis Wagner"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "时空预测与交通智能": [
+      {
+        "title": "DeFT: Learning Dynamic Deviations with Template Guidance for Traffic Forecasting",
+        "title_zh": "DeFT：基于模板引导学习动态偏差的交通预测方法",
+        "link": "https://arxiv.org/abs/2612.28976v1",
+        "summary": "Traffic forecasting is a core task in intelligent transportation systems. From a temporal perspective, traffic flow exhibits stable periodic patterns and dynamic deviations.Existing decomposition-based approaches commonly model these two components separately. However, the evolution of traffic devia",
+        "summary_zh": "交通预测是智能交通系统的核心任务，交通流兼具稳定周期模式与动态偏差。现有基于分解的方法通常将两者分别建模，忽略了交通偏差演化的内在关联。本文提出DeFT框架，利用模板引导学习动态偏差，将周期模式与偏差演化有机结合，在多个交通预测基准上取得更优性能，为时空序列预测提供了新的建模范式。",
+        "published": "2026-12-17T15:50:15Z",
+        "authors": [
+          "Qi Feng",
+          "Zidong Wang",
+          "Yujie Cui"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "AI治理与安全": [
+      {
+        "title": "Fit for Purpose? Multi-Stakeholder Perspectives on Evaluations of Language-Based AI in Policing",
+        "title_zh": "适用性评估？警务中语言类AI评估的多利益相关者视角",
+        "link": "https://arxiv.org/abs/2612.29100v1",
+        "summary": "Police forces within England and Wales are building and procuring language-based artificial intelligence (AI) systems at pace, aiming for productivity gains. Inaccurate outputs from these AI systems can have negative real-world effects, damaging the model of policing-by-consent. Current automatic sp...",
+        "summary_zh": "本文聚焦英格兰和威尔士警务部门快速部署语言类AI系统的现实背景，探讨AI输出不准确可能损害“同意式警务”模式的风险。研究从多利益相关者视角出发，审视现有自动评估方法的适用性，提出应结合警务实践需求与社会影响进行系统评估，为负责任地采购和部署语言AI提供治理建议。",
+        "published": "2026-12-17T16:39:46Z",
+        "authors": [
+          "Mackenzie Jorgensen",
+          "Nneoma Ogbonna",
+          "Miri Zilka"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Negotiation-Based Attacks on Language Model Agents",
+        "title_zh": "针对语言模型智能体的基于协商的攻击",
+        "link": "https://arxiv.org/abs/2612.29325v1",
+        "summary": "LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent cannot simply refuse sensitive requests: it m...",
+        "summary_zh": "随着LLM智能体代表用户与服务方智能体进行多轮交互，信息共享的适当性依赖具体任务，用户智能体难以简单拒绝敏感请求。本文提出基于协商的攻击框架，揭示攻击者可通过多轮对话诱导智能体泄露用户敏感信息，并分析现有防御的不足，为智能体隐私保护与安全交互设计提供新视角。",
+        "published": "2026-12-17T18:25:04Z",
+        "authors": [
+          "Abhimanyu Hans",
+          "Octavian Suciu",
+          "Kassem Fawaz"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Coordinating AI Agent Emergency Shutdowns",
+        "title_zh": "协调AI智能体紧急关停机制",
+        "link": "https://arxiv.org/abs/2612.29291v1",
+        "summary": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have proposed requiring \"...",
+        "summary_zh": "AI智能体在数小时或数天内连续执行未经授权操作的事件日益增多，紧急关停可限制持续危害。针对立法者提出的关停要求，本文研究多智能体环境下紧急关停的协调问题，分析关停信号传递、执行一致性与责任归属等挑战，提出协调机制设计原则，为AI安全治理与监管落地提供参考。",
+        "published": "2026-12-17T18:07:46Z",
+        "authors": [
+          "Leon Staufer",
+          "Sam Boger",
+          "Oskar Galeev"
+        ],
+        "categories": [
+          "cs.CY",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+        "title_zh": "测量不足够：智能体AI责任的因果验证",
+        "link": "https://arxiv.org/abs/2612.29395v1",
+        "summary": "Agentic AI acts autonomously in the world on behalf of users, and thus raises principal-agent problems, which the legal system addresses through duties of loyalty and care. Corresponding proposals to govern agentic AI work only if loyalty and care can be verified by an external auditor. We ask under",
+        "summary_zh": "本文探讨自主智能体AI在代表用户行动时引发的委托-代理问题，类比法律体系中的忠诚与勤勉义务。作者指出，现有的智能体AI治理提案只有在外部审计者能够验证忠诚与勤勉时才能奏效。研究追问在何种条件下可以对智能体AI的责任进行因果验证，强调仅靠测量（如性能指标）不足以建立责任归属，需要因果层面的验证机制。该工作为AI治理、责任归属和审计框架提供了理论基础，对构建可信赖的自主AI系统具有重要的政策与实践意义。",
+        "published": "2026-12-17T18:51:12Z",
+        "authors": [
+          "Sebastian Benthall"
+        ],
+        "categories": [
+          "cs.AI"
+        ]
+      }
+    ],
+    "优化算法与模型训练": [
+      {
+        "title": "ReAdam: Reformulating Adam for Low-bit Quantization",
+        "title_zh": "ReAdam：面向低位量化的Adam优化器重构",
+        "link": "https://arxiv.org/abs/2612.29311v1",
+        "summary": "Adaptive optimizers like Adam are very effective for model training, adaptively adjusting the learning rate for each learnable parameter using first- and second-order gradient statistics. However, storing these moments substantially increases the memory footprint. Existing memory-efficient optimizer...",
+        "summary_zh": "Adam等自适应优化器利用一阶和二阶梯度统计量为每个参数自适应调整学习率，但存储动量显著增加内存开销。本文提出ReAdam，重构Adam的状态表示以适配低位量化，在保持优化效果的同时大幅降低优化器内存占用，为大规模模型训练提供更高效的优化方案。",
+        "published": "2026-12-17T18:18:16Z",
+        "authors": [
+          "Darshan Prabhu",
+          "Dan Jurafsky",
+          "Preethi Jyothi"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "自然语言处理与评估": [
+      {
+        "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+        "title_zh": "Ask Twice：用于忠实度评估的双向交叉编码器评分",
+        "link": "https://arxiv.org/abs/2612.29410v1",
+        "summary": "Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully supported by its cited evidence is still an ongoing research problem. The task of evaluating attribution quality, or faithfulness to t...",
+        "summary_zh": "当前基于LLM的问答系统为生成声明提供引用证据，但判断每条声明是否被引用证据充分支持仍是难题。本文提出“Ask Twice”双向交叉编码器评分方法，通过正反向两次评估提升归因质量与忠实度判定的准确性，为可信问答系统提供更可靠的评估工具。",
+        "published": "2026-12-17T18:55:38Z",
+        "authors": [
+          "Arnav Mantro",
+          "Leslie Barrett"
+        ],
+        "categories": [
+          "cs.CL",
+          "cs.AI"
+        ]
+      }
+    ],
+    "AI for Science / 自主实验室": [
+      {
+        "title": "Detecting microplate batch effects during closed-loop experiments in AI self-driving laboratories",
+        "title_zh": "AI自主实验室闭环实验中微孔板批次效应的检测",
+        "link": "https://arxiv.org/abs/2612.29045v1",
+        "summary": "Many self-driving laboratories (SDLs) for the life sciences conduct experiments in multi well plates, presenting the risk of plate-to-plate variation (known as batch effects). These effects impact how well artificial intelligence-based algorithms automatically select new experiments. However, the fi",
+        "summary_zh": "本文针对生命科学AI自主实验室（SDLs）在多孔板实验中面临的板间变异（批次效应）问题展开研究。批次效应会干扰基于AI算法的实验自动选择过程，但现有方法难以在闭环实验中有效检测和校正。作者提出了一种在闭环实验流程中检测微孔板批次效应的新方法，旨在提升AI驱动实验决策的稳健性与可靠性。该工作对保障自主实验室实验数据的可重复性和AI算法决策质量具有重要意义，为生命科学自动化实验平台提供了关键的质量控制手段。",
+        "published": "2026-12-17T16:14:58Z",
+        "authors": [
+          "Maia S. Kapur",
+          "Bram Stone",
+          "Angela Cintolesi"
+        ],
+        "categories": [
+          "q-bio.QM",
+          "cs.AI"
+        ]
+      }
+    ],
+    "计算机视觉 / 生成模型": [
+      {
+        "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+        "title_zh": "通过缺陷自适应重锚定在边缘端加速视频世界模型",
+        "link": "https://arxiv.org/abs/2612.29444v1",
+        "summary": "Video world models require many expensive neural evaluations along their sampling trajectories. Caching skips some of them, but each approximate output alters the subsequent trajectory, and its error is unobservable precisely when the evaluation is skipped. We introduce the Defect-Adaptive Reanchori",
+        "summary_zh": "视频世界模型在采样轨迹上需要大量昂贵的神经评估。缓存虽可跳过部分评估，但每次近似输出都会改变后续轨迹，且误差在跳过评估时恰恰不可观测。本文提出缺陷自适应重锚定（Defect-Adaptive Reanchoring）方法，通过自适应地重新锚定采样轨迹来纠正累积误差，从而在边缘设备上加速视频世界模型的推理。该方法在保证生成质量的同时显著降低计算开销，为视频世界模型在资源受限场景下的部署提供了有效方案。",
+        "published": "2026-12-17T18:59:57Z",
+        "authors": [
+          "Umair Nawaz",
+          "Ufaq Khan",
+          "Abdelrahman M. Shaker"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ]
+      },
+      {
+        "title": "Tokens Where it Matters: Surprise-Driven Adaptive Tokenization for 3D Masked Autoencoding",
+        "title_zh": "在关键处分配Token：面向3D掩码自编码的惊喜驱动自适应Token化",
+        "link": "https://arxiv.org/abs/2612.29421v1",
+        "summary": "Most 3D point cloud encoders split a point cloud into tokens with fixed geometric priors, such as voxel grids or farthest point sampling, so the number of tokens in a region depends on its size rather than the complexity of its content. In this work, we study how the choice of tokens affects self-su",
+        "summary_zh": "大多数3D点云编码器采用体素网格或最远点采样等固定几何先验将点云划分为token，导致区域token数量取决于其大小而非内容复杂度。本文研究token选择对3D掩码自编码自监督学习的影响，提出惊喜驱动（surprise-driven）的自适应token化方法，根据内容复杂度动态分配token，将更多token集中在信息丰富的关键区域。该方法提升了3D点云表征学习的效率与效果，为3D自监督学习提供了新的token化范式。",
+        "published": "2026-12-17T18:57:40Z",
+        "authors": [
+          "Tommaso Galliena",
+          "Austin T. Wang",
+          "Angel X. Chang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.CL"
+        ]
+      }
+    ],
+    "多智能体系统 / LLM智能体": [
+      {
+        "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+        "title_zh": "PluribusBench：AI智能体能否在多边谈判中胜任代表你的利益？",
+        "link": "https://arxiv.org/abs/2612.29306v1",
+        "summary": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. We introduce Pluribus",
+        "summary_zh": "语言模型智能体即将承担在排程、销售甚至外交等场景中代表用户利益、与其他方博弈的任务。然而现有混合动机环境下的智能体评估多关注集体结果或仅涉及少数参与方。本文提出PluribusBench基准，用于评估AI智能体在多边谈判中胜任代表用户利益的能力。该基准填补了多方谈判场景下智能体利益代表能力评估的空白，对推动智能体在真实多方博弈应用中的可靠性具有重要价值。",
+        "published": "2026-12-17T18:15:06Z",
+        "authors": [
+          "Alan Zhu",
+          "Joseph E. Gonzalez"
+        ],
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.CL"
+        ]
+      },
+      {
+        "title": "Self-Induced Livelock in LLM Agent Harnesses",
+        "title_zh": "LLM智能体框架中的自诱导活锁问题",
+        "link": "https://arxiv.org/abs/2612.29384v1",
+        "summary": "A coding agent can read the right files yet never see them together. Its harness calls the language model and runs its tools. To shorten the conversation, the harness replaces older messages with a summary. This compaction can discard a file the model needs. Reading it again can trigger another comp",
+        "summary_zh": "编程智能体可能读取了正确的文件却始终无法同时看到它们。其框架通过摘要替换旧消息以压缩对话，但压缩可能丢弃模型所需的文件，重新读取又会触发新一轮压缩，形成自诱导活锁（self-induced livelock）。本文系统分析了LLM智能体框架中由上下文压缩机制引发的活锁现象，揭示了框架设计与模型行为交互导致的失效模式，为提升智能体系统的鲁棒性和可靠性提供了重要洞察。",
+        "published": "2026-12-17T18:49:50Z",
+        "authors": [
+          "Xin Xu",
+          "Yuxiang Liu",
+          "Yang Liu"
+        ],
+        "categories": [
+          "cs.SE",
+          "cs.AI"
+        ]
+      }
+    ],
+    "多智能体系统": [
+      {
+        "title": "Learning to Bargain Through an Allocation-Sensitive Value Bridge",
+        "title_zh": "通过分配敏感的价值桥学习议价",
+        "link": "https://arxiv.org/abs/2612.29219v1",
+        "summary": "Learning to bargain within a larger sequential decision problem requires agents to identify which exchanges to make and which proposals others will accept. When the value of an exchange is endogenous to the surrounding task, agents face sparse and high variance reward signals during bargaining. We i",
+        "summary_zh": "该论文研究序贯决策问题中的议价学习，智能体需判断哪些交换值得进行以及哪些提议会被对方接受。当交换价值内生于周围任务时，议价过程面临稀疏且高方差的奖励信号。作者提出一种分配敏感的价值桥方法，通过构建连接议价与任务价值的中间表示，缓解稀疏奖励带来的学习困难，使智能体在多智能体议价场景中更有效地学习策略。",
+        "published": "2026-12-17T17:34:12Z",
+        "authors": [
+          "Mazen Hamid",
+          "Jeremy Kedziora"
+        ],
+        "categories": [
+          "cs.MA",
+          "cs.AI",
+          "cs.LG"
+        ]
+      }
+    ],
+    "AI智能体与软件工程": [
+      {
+        "title": "Executable contracts and version selection govern capability retention in artificial intelligence agents",
+        "title_zh": "可执行契约与版本选择决定人工智能智能体的能力保持",
+        "link": "https://arxiv.org/abs/2612.29296v1",
+        "summary": "Artificial intelligence agents handing over scientific control software across isolated sessions can archive every revision yet still lose verified physical capability. Built atop OmniForge, we formalize TENET, an executable-contract framework that binds each transferable program to a typed six-tupl",
+        "summary_zh": "该论文关注AI智能体在隔离会话间移交科学控制软件时的能力保持问题：即使归档了所有修订版本，已验证的物理能力仍可能丢失。作者在OmniForge基础上形式化提出TENET框架，通过可执行契约将每个可迁移程序绑定到类型化的六元组，并结合版本选择机制，确保智能体在跨会话交接后仍能保留并验证其物理执行能力，为AI智能体的可靠软件交接提供了工程化方案。",
+        "published": "2026-12-17T18:11:38Z",
+        "authors": [
+          "Tianyi Yu",
+          "Lilin Wang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.RO",
+          "cs.SE"
+        ]
+      }
+    ],
+    "AI智能体与安全（AI Agents & Security）": [
+      {
+        "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+        "title_zh": "CryptoBench-SC：对称密码分析中智能体可验证评估的基准",
+        "link": "https://arxiv.org/abs/2612.29063v1",
+        "summary": "Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclusions are supported by reliable evidence. Existing benchmarks lack systematic coverage of research-level tasks in symmetric cryptanalysis.",
+        "summary_zh": "该论文提出CryptoBench-SC，一个用于对称密码分析中AI智能体可验证评估的基准。针对现有基准缺乏对研究级对称密码分析任务系统覆盖的问题，该基准强调不仅验证最终答案，还检查分析结论是否有可靠证据支持。它为自动化密码分析智能体的能力评估提供了系统化、可验证的评测框架，推动AI在密码学分析中的可信应用。",
+        "published": "2026-12-17T16:22:08Z",
+        "authors": [
+          "Pengyuan Wang",
+          "Xutong Mu",
+          "Xiao Li"
+        ],
+        "categories": [
+          "cs.CR",
+          "cs.AI"
+        ]
+      }
+    ],
+    "大语言模型与心理健康（LLM & Mental Health）": [
+      {
+        "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+        "title_zh": "Omni-PsyBench：多会话心理咨询中文本与语音语言模型咨询能力基准",
+        "link": "https://arxiv.org/abs/2612.28948v1",
+        "summary": "Large language models (LLMs) are increasingly deployed for mental-health support. Most existing benchmarks, however, focus on single-session dialogues, static reconstructions, or text-only interactions, falling short of evaluating therapeutic continuity across a full course of care. We introduce Omni-PsyBench.",
+        "summary_zh": "该论文提出Omni-PsyBench，用于评估文本和语音语言模型在多会话心理咨询中的咨询能力。现有基准多关注单会话对话、静态重建或纯文本交互，难以评估完整治疗过程中的连续性与治疗关系。Omni-PsyBench填补了这一空白，系统评测模型在多轮、多模态心理咨询场景中的胜任力，对心理健康AI的安全部署具有重要参考价值。",
+        "published": "2026-12-17T15:38:24Z",
+        "authors": [
+          "Shihao Xu",
+          "Mingcong Zuo",
+          "Xinying Zhang"
+        ],
+        "categories": [
+          "cs.AI",
+          "cs.HC"
+        ]
+      }
+    ],
+    "自动驾驶与世界模型（Autonomous Driving & World Models）": [
+      {
+        "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+        "title_zh": "DangerWorld：学习安全关键世界模型以构建更安全的自动驾驶策略",
+        "link": "https://arxiv.org/abs/2612.29367v1",
+        "summary": "World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on safe driving clips and are therefore biased towards generating nominally safe future rollouts, even when the observed driving history indicates danger.",
+        "summary_zh": "该论文提出DangerWorld，通过学习安全关键的世界模型来提升自动驾驶策略的安全性。现有世界模型主要在安全驾驶片段上训练，倾向于生成名义上安全的未来轨迹，即使历史观测已显示危险。DangerWorld针对这一偏差，生成危险场景以训练和评估策略，从而提高自动驾驶系统在安全关键情形下的鲁棒性与安全性。",
+        "published": "2026-12-17T18:44:06Z",
+        "authors": [
+          "Shuhong Zheng",
+          "Sushant Veer",
+          "Thomas Tian"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.AI",
+          "cs.CV",
+          "cs.LG"
+        ]
+      }
+    ],
+    "边缘计算与高效机器学习（Edge Computing & Efficient ML）": [
+      {
+        "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+        "title_zh": "MultiProjHD：面向高效边缘推理的投影对齐无监督超维计算集成方法",
+        "link": "https://arxiv.org/abs/2612.29011v1",
+        "summary": "Embedded systems often need to learn from unlabeled data under tight resource constraints. Hyperdimensional computing (HDC) is attractive for this setting, but unsupervised HDC still suffers from limited clustering accuracy. Ensemble learning can improve robustness, yet unsupervised HDC ensembles are challenging.",
+        "summary_zh": "该论文提出MultiProjHD，一种投影对齐的无监督超维计算（HDC）集成方法，用于资源受限的边缘推理。针对无监督HDC聚类精度有限、集成学习难以直接应用的问题，该方法通过投影对齐构建集成模型，在保持HDC高效性的同时提升鲁棒性与准确率，为嵌入式系统在无标签数据下的高效学习提供了实用方案。",
+        "published": "2026-12-17T16:00:43Z",
+        "authors": [
+          "Siddharth Sharma",
+          "Anya Wang",
+          "Tajana Rosing"
+        ],
+        "categories": [
+          "cs.LG",
+          "cs.AI"
+        ]
+      }
+    ],
+    "计算机视觉与生物医学（CV & Biomedical）": [
+      {
+        "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+        "title_zh": "MisLocus：用于蛋白质错误定位的单细胞成像基准",
+        "link": "https://arxiv.org/abs/2612.29218v1",
+        "summary": "Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization, but benchmarking image representations for automated detection requires data for reference (healthy) proteins and their variants.",
+        "summary_zh": "该论文提出MisLocus，一个用于蛋白质错误定位检测的单细胞成像基准。基因变异可改变蛋白质在细胞内的位置并导致疾病，显微镜可检测此类错误定位，但自动检测的图像表征评估需要参考健康蛋白及其变体的数据。MisLocus提供系统化基准，推动计算机视觉方法在蛋白质错误定位自动识别中的发展，具有生物医学应用价值。",
+        "published": "2026-12-17T17:33:38Z",
+        "authors": [
+          "Johan Fredin Haslum",
+          "Alán F. Muñoz",
+          "Cihan Ruan"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG",
+          "q-bio.QM",
+          "q-bio.SC"
+        ]
+      }
+    ]
+  },
+  "category_summaries": {
+    "大语言模型/LLM与代码智能体": "今日大语言模型/LLM与代码智能体方向共有2篇论文",
+    "持续学习与知识蒸馏": "今日持续学习与知识蒸馏方向共有1篇论文",
+    "强化学习与代码生成": "今日强化学习与代码生成方向共有1篇论文",
+    "模仿学习与多智能体/游戏智能": "今日模仿学习与多智能体/游戏智能方向共有1篇论文",
+    "计算机视觉 / 医学影像基础模型": "今日计算机视觉 / 医学影像基础模型方向共有1篇论文",
+    "大语言模型 / LLM": "今日大语言模型 / LLM方向共有2篇论文",
+    "因果推断 / 优化算法": "今日因果推断 / 优化算法方向共有1篇论文",
+    "工程建模 / 知识表示与智能体": "今日工程建模 / 知识表示与智能体方向共有1篇论文",
+    "大语言模型/LLM": "今日大语言模型/LLM方向共有11篇论文",
+    "生成模型": "今日生成模型方向共有2篇论文",
+    "强化学习/RL": "今日强化学习/RL方向共有1篇论文",
+    "NLP": "今日NLP方向共有1篇论文",
+    "心理测量与AI应用": "今日心理测量与AI应用方向共有1篇论文",
+    "神经网络架构与理论": "今日神经网络架构与理论方向共有1篇论文",
+    "信息检索与重排序": "今日信息检索与重排序方向共有1篇论文",
+    "多模态学习": "今日多模态学习方向共有6篇论文",
+    "人机协作与多智能体": "今日人机协作与多智能体方向共有1篇论文",
+    "大语言模型评估与公平性": "今日大语言模型评估与公平性方向共有2篇论文",
+    "代码生成与强化学习": "今日代码生成与强化学习方向共有1篇论文",
+    "智能体与数据合成": "今日智能体与数据合成方向共有1篇论文",
+    "扩散语言模型与服务系统": "今日扩散语言模型与服务系统方向共有1篇论文",
+    "大语言模型/LLM与形式化验证": "今日大语言模型/LLM与形式化验证方向共有1篇论文",
+    "大语言模型架构/优化算法": "今日大语言模型架构/优化算法方向共有1篇论文",
+    "计算机视觉/自监督预训练": "今日计算机视觉/自监督预训练方向共有1篇论文",
+    "机器人/自动驾驶与生成模型": "今日机器人/自动驾驶与生成模型方向共有1篇论文",
+    "多模态学习/NLP": "今日多模态学习/NLP方向共有1篇论文",
+    "系统与分布式计算": "今日系统与分布式计算方向共有1篇论文",
+    "机器人": "今日机器人方向共有3篇论文",
+    "机器学习/分布式追踪": "今日机器学习/分布式追踪方向共有1篇论文",
+    "计算机视觉与多模态学习": "今日计算机视觉与多模态学习方向共有1篇论文",
+    "大语言模型与可解释性": "今日大语言模型与可解释性方向共有2篇论文",
+    "机器学习理论与异常检测": "今日机器学习理论与异常检测方向共有1篇论文",
+    "时空预测与交通智能": "今日时空预测与交通智能方向共有1篇论文",
+    "AI治理与安全": "今日AI治理与安全方向共有4篇论文",
+    "优化算法与模型训练": "今日优化算法与模型训练方向共有1篇论文",
+    "自然语言处理与评估": "今日自然语言处理与评估方向共有1篇论文",
+    "AI for Science / 自主实验室": "今日AI for Science / 自主实验室方向共有1篇论文",
+    "计算机视觉 / 生成模型": "今日计算机视觉 / 生成模型方向共有2篇论文",
+    "多智能体系统 / LLM智能体": "今日多智能体系统 / LLM智能体方向共有2篇论文",
+    "多智能体系统": "今日多智能体系统方向共有1篇论文",
+    "AI智能体与软件工程": "今日AI智能体与软件工程方向共有1篇论文",
+    "AI智能体与安全（AI Agents & Security）": "今日AI智能体与安全（AI Agents & Security）方向共有1篇论文",
+    "大语言模型与心理健康（LLM & Mental Health）": "今日大语言模型与心理健康（LLM & Mental Health）方向共有1篇论文",
+    "自动驾驶与世界模型（Autonomous Driving & World Models）": "今日自动驾驶与世界模型（Autonomous Driving & World Models）方向共有1篇论文",
+    "边缘计算与高效机器学习（Edge Computing & Efficient ML）": "今日边缘计算与高效机器学习（Edge Computing & Efficient ML）方向共有1篇论文",
+    "计算机视觉与生物医学（CV & Biomedical）": "今日计算机视觉与生物医学（CV & Biomedical）方向共有1篇论文"
+  },
+  "highlights": [
+    "研究亮点1：SWELSP（符号索引导航）针对编码智能体token开销问题，用符号级索引替代文本检索，直接定位完整定义与符号关系，有望显著降低仓库级代码任务的推理成本。",
+    "研究亮点2：Count the constraints, not the tests 提出以“约束数量”而非“测试数量”衡量验证器多样性，揭示测试冗余对RLVR学习信号的上限影响，对代码强化学习的数据与验证器设计具有指导意义。",
+    "研究亮点3：RoPlay 将评估重心从胜率扩展到“类人行为”，通过扩展模仿学习在多玩家3D环境中训练兼具竞技能力与行为相似性的智能体，为游戏智能体的人性化评估提供新范式。",
+    "研究亮点1：Juno（面向乳腺MRI的体积基础模型）将通用医学影像基础模型范式引入多序列体积乳腺MRI，有望缓解专家标注稀缺并统一筛查、诊断与治疗监测等多任务，学术与临床应用价值突出。",
+    "研究亮点2：Usersonas揭示后训练语言模型持续推断并利用用户身份（usersona）来塑造回复的机制，为理解LLM个性化行为、用户信息保持与潜在隐私/安全问题提供了新的分析视角。",
+    "研究亮点3：最小前门调整集工作提出广义完备的前门因果识别判据及快速算法，弥补Pearl判据仅充分不必要且计算复杂的问题，对因果推断的可识别性理论与算法实践均有重要贡献。",
+    "研究亮点1：ESPA（arXiv:2612.29160）提出在消费级设备上通过输入token分块提升本地推理容量，实现万亿参数模型的端侧部署，兼顾隐私安全与高效推理，对端侧大模型实用化具有重要推动作用。",
+    "研究亮点2：Training Recipes Leak Through Behavioral Fingerprints（arXiv:2612.29242）首次揭示文本到图像扩散模型生成图像中蕴含训练超参数的行为指纹，可被黑盒反推，对模型知识产权保护与安全审计具有重要警示意义。",
+    "研究亮点3：ReelBranch（arXiv:2612.29305）提出面向长时程智能体视频生成的强化学习框架，通过局部信用分配避免多视频渲染评分的高成本，为复杂多步工具调用场景下的RL训练提供了高效方案。",
+    "研究亮点1：《How Much Can Loops Replace Parameters?》从理论上刻画了循环神经网络的参数-计算前沿，明确了循环重用替代参数存储的锐利边界，对循环深度语言模型等高效架构设计具有重要理论指导价值。"
+  ],
+  "daily_summary": "今日共收集73篇arXiv AI论文，涵盖46个研究方向。"
+}

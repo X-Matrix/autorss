@@ -1,0 +1,17 @@
+{
+  "title": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
+  "link": "https://arxiv.org/abs/2612.29110v1",
+  "published": "2026-12-17T16:46:05Z",
+  "updated": "2026-12-17T16:46:05Z",
+  "summary": "Long-document reranking requires identifying relevant evidence and comparing documents, but independently scoring every block incurs substantial inference overhead. We propose J2List, a training-free, two-level listwise reranker using the JEV decision model. The inner stage jointly scores blocks within each document and selects original evidence by expected relevance (ER); the outer stage uses the same model to compare documents through their evidence, without propagating inner scores. On TREC DL19 and DL23 document ranking, J2List achieves nDCG@10 of 0.759 and 0.481, respectively. Gains over leading-block and Qwen3-based selection are significant on both datasets. Compared with independent block scoring, inner listwise scoring reduces requests by 97.4% and input tokens by 57.3% on DL19, with similar and even higher observed effectiveness. Ablations identify outer listwise comparison as the larger source of effectiveness gains and support ER over most-likely grade (MLG) document scoring.",
+  "id": "http://arxiv.org/abs/2612.29110v1",
+  "authors": [
+    "Minghan Li",
+    "Eric Gaussier"
+  ],
+  "categories": [
+    "cs.IR",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.29110v1"
+}
