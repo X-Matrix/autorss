@@ -1,0 +1,19 @@
+{
+  "title": "Verification Loops in Agentic Workflows: When They Help, When They Hurt, and Where to Place Them",
+  "link": "https://arxiv.org/abs/2612.35337v1",
+  "published": "2026-12-21T17:50:24Z",
+  "updated": "2026-12-21T17:50:24Z",
+  "summary": "Verifier-gated loops can repair errors or damage correct work in agentic workflows. We establish conditions under which locally non-harmful loops jointly preserve final accuracy relative to one-pass execution, under binary correctness and stated dependence assumptions. In chains with fixed conditional mechanisms and input-independent loop rates, isolated local non-harm checks suffice when downstream steps are at least as accurate on correct inputs as on wrong ones. For general directed acyclic graphs (DAGs), our guarantee requires non-harm for every parent-correctness configuration. Counterexamples show how local improvements can be reversed downstream and why pooled checks across task types can fail. We analyze fixed-round loops and stopping at first acceptance, and derive criteria for loop placement, verifier quality, and certification from finite data. Lean~4 with Mathlib checks central results under these assumptions; written extensions are identified separately. Exploratory experiments on Grade School Math 8K (GSM8K) found equal observed accuracy across four policies and the lowest realized cost for one-pass generation. A controlled tool-call study compares checking and repair policies across several settings with injected errors.",
+  "id": "http://arxiv.org/abs/2612.35337v1",
+  "authors": [
+    "Nhan Pham",
+    "Harikrishna Sivvala",
+    "Manisha Verma",
+    "Biswa Sengupta"
+  ],
+  "categories": [
+    "cs.AI",
+    "cs.SE"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.35337v1"
+}
