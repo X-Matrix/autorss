@@ -1,0 +1,20 @@
+{
+  "title": "Experience-Guided Behavior Adaptation for Large Language Models",
+  "link": "https://arxiv.org/abs/2612.37377v1",
+  "published": "2026-12-22T16:13:41Z",
+  "updated": "2026-12-22T16:13:41Z",
+  "summary": "Large language models (LLMs) cannot accumulate experience across interactions without parameter updates. Retrieval-augmented generation and memory-based approaches attempt to leverage past interactions but typically rely on semantic similarity alone and ignore whether experiences actually improve performance. We introduce an uncertainty-aware guidance framework that distills compact guidance from past failures and selects it via a contextual bandit formulation. Each guidance item maintains a Beta posterior over effectiveness, and Thompson sampling balances exploration and exploitation, allowing the model to downweight unhelpful guidance over time. Across benchmarks, our method corrects up to 69.5% of prior errors and improves Haiku 4.5 accuracy by up to 26%. Notably, guidance distilled from a weaker open-weight model (Qwen3 4B) transfers effectively to a stronger proprietary model (Haiku 4.5), demonstrating experience exchange across models in the context space.",
+  "id": "http://arxiv.org/abs/2612.37377v1",
+  "authors": [
+    "Iknoor Singh",
+    "Harjot Singh",
+    "Abhishek Tripathi",
+    "Niresh Agarwal",
+    "Murat Sensoy"
+  ],
+  "categories": [
+    "cs.CL",
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.37377v1"
+}
