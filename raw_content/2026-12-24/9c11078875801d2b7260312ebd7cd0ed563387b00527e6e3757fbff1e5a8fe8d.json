@@ -1,0 +1,20 @@
+{
+  "title": "A Progressively Compensated Linear Indexer for Sparse Attention",
+  "link": "https://arxiv.org/abs/2612.41318v1",
+  "published": "2026-12-24T17:45:53Z",
+  "updated": "2026-12-24T17:45:53Z",
+  "summary": "A few index heads can identify which keys deserve full scoring even when those heads cannot reliably select the final attention set. We exploit this difference in the Progressively Compensated Linear Indexer (PCLI). A linear scan uses activation rates from completed query blocks. The variant PCLI$^\\dagger$ restores nonlinear responses on successively smaller pools, prioritizing heads whose residuals varied most across keys in the preceding block. On 24 held-out LongBench v2 contexts with GLM-5.3, PCLI$^\\dagger$ lowers mean relative attention output error from 0.162% to 0.035% at the same estimated scoring budget as direct reranking. Freezing the first head order gives 0.036% error. These results suggest that a small subset of heads can guide pruning even when final selection still requires all heads.",
+  "id": "http://arxiv.org/abs/2612.41318v1",
+  "authors": [
+    "Gramsci Li",
+    "Heng Xu",
+    "Lele Yang",
+    "Zhu Meng",
+    "Fei Su",
+    "Zhicheng Zhao"
+  ],
+  "categories": [
+    "cs.AI"
+  ],
+  "pdf_link": "https://arxiv.org/pdf/2612.41318v1"
+}
